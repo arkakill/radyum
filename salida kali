@@ -1,0 +1,1279 @@
+===== BLOQUE COMUN: MAINNET =====
+  145339:       55 08 02 00 02 00 00 00 if r8 != 0x2 goto +0x2 <.text+0x11bcd0>
+  145340:       b7 01 00 00 1a 00 00 00 r1 = 0x1a
+  145341:       05 00 0c 00 00 00 00 00 goto +0xc <.text+0x11bd30>
+  145342:       7b 8a f0 ff 00 00 00 00 *(u64 *)(r10 - 0x10) = r8
+  145343:       7b 7a f8 ff 00 00 00 00 *(u64 *)(r10 - 0x8) = r7
+  145344:       bf a1 00 00 00 00 00 00 r1 = r10
+  145345:       07 01 00 00 f0 ff ff ff r1 += -0x10
+  145346:       85 10 00 00 b0 3f 00 00 call 0x3fb0
+  145347:       bf a1 00 00 00 00 00 00 r1 = r10
+  145348:       07 01 00 00 68 fd ff ff r1 += -0x298
+  145349:       bf 82 00 00 00 00 00 00 r2 = r8
+  145350:       bf 73 00 00 00 00 00 00 r3 = r7
+  145351:       85 10 00 00 8d 41 00 00 call 0x418d
+  145352:       61 a2 6c fd 00 00 00 00 r2 = *(u32 *)(r10 - 0x294)
+  145353:       61 a1 68 fd 00 00 00 00 r1 = *(u32 *)(r10 - 0x298)
+  145354:       63 26 04 00 00 00 00 00 *(u32 *)(r6 + 0x4) = r2
+  145355:       63 16 00 00 00 00 00 00 *(u32 *)(r6 + 0x0) = r1
+  145356:       95 00 00 00 00 00 00 00 exit
+  145357:       bf 57 00 00 00 00 00 00 r7 = r5
+  145358:       bf 49 00 00 00 00 00 00 r9 = r4
+  145359:       bf 38 00 00 00 00 00 00 r8 = r3
+  145360:       7b 2a a0 fe 00 00 00 00 *(u64 *)(r10 - 0x160) = r2
+  145361:       bf 16 00 00 00 00 00 00 r6 = r1
+  145362:       18 01 00 00 4e 63 15 00 00 00 00 00 00 00 00 00 r1 = 0x15634e ll
+  145364:       b7 02 00 00 1c 00 00 00 r2 = 0x1c
+  145365:       85 10 00 00 ff ff ff ff call -0x1
+  145366:       79 71 08 f0 00 00 00 00 r1 = *(u64 *)(r7 - 0xff8)
+  145367:       a5 01 08 00 02 00 00 00 if r1 < 0x2 goto +0x8 <.text+0x11bde0>
+  145368:       bf 12 00 00 00 00 00 00 r2 = r1
+  145369:       57 02 00 00 fe ff ff ff r2 &= -0x2
+  145370:       15 02 05 00 02 00 00 00 if r2 == 0x2 goto +0x5 <.text+0x11bde0>
+  145371:       bf 12 00 00 00 00 00 00 r2 = r1
+  145372:       57 02 00 00 fc ff ff ff r2 &= -0x4
+  145373:       15 02 02 00 04 00 00 00 if r2 == 0x4 goto +0x2 <.text+0x11bde0>
+  145374:       47 02 00 00 04 00 00 00 r2 |= 0x4
+  145375:       55 02 17 00 0c 00 00 00 if r2 != 0xc goto +0x17 <.text+0x11be98>
+  145376:       18 01 00 00 00 9a 15 00 00 00 00 00 00 00 00 00 r1 = 0x159a00 ll
+  145378:       85 10 00 00 42 56 00 00 call 0x5642
+  145379:       bf 01 00 00 00 00 00 00 r1 = r0
+  145380:       57 01 00 00 03 00 00 00 r1 &= 0x3
+  145381:       bf 12 00 00 00 00 00 00 r2 = r1
+  145382:       07 02 00 00 fe ff ff ff r2 += -0x2
+  145383:       a5 02 06 00 02 00 00 00 if r2 < 0x2 goto +0x6 <.text+0x11be50>
+  145384:       15 01 05 00 00 00 00 00 if r1 == 0x0 goto +0x5 <.text+0x11be50>
+  145385:       79 01 07 00 00 00 00 00 r1 = *(u64 *)(r0 + 0x7)
+  145386:       79 12 00 00 00 00 00 00 r2 = *(u64 *)(r1 + 0x0)
+  145387:       15 02 02 00 00 00 00 00 if r2 == 0x0 goto +0x2 <.text+0x11be50>
+  145388:       79 01 ff ff 00 00 00 00 r1 = *(u64 *)(r0 - 0x1)
+  145389:       8d 00 00 00 02 00 00 00 callx r0
+  145390:       bf a1 00 00 00 00 00 00 r1 = r10
+  145391:       07 01 00 00 a8 fe ff ff r1 += -0x158
+  145392:       b7 02 00 00 66 00 00 00 r2 = 0x66
+  145393:       85 10 00 00 22 45 00 00 call 0x4522
+  145394:       79 a9 b0 fe 00 00 00 00 r9 = *(u64 *)(r10 - 0x150)
+  145395:       79 a8 a8 fe 00 00 00 00 r8 = *(u64 *)(r10 - 0x158)
+  145396:       7b 86 00 00 00 00 00 00 *(u64 *)(r6 + 0x0) = r8
+  145397:       7b 96 08 00 00 00 00 00 *(u64 *)(r6 + 0x8) = r9
+  145398:       95 00 00 00 00 00 00 00 exit
+  145399:       79 74 00 f0 00 00 00 00 r4 = *(u64 *)(r7 - 0x1000)
+  145400:       69 42 00 00 00 00 00 00 r2 = *(u16 *)(r4 + 0x0)
+  145401:       7b 2a 98 fe 00 00 00 00 *(u64 *)(r10 - 0x168) = r2
+  145402:       69 42 02 00 00 00 00 00 r2 = *(u16 *)(r4 + 0x2)
+  145403:       7b 2a 90 fe 00 00 00 00 *(u64 *)(r10 - 0x170) = r2
+  145404:       61 42 04 00 00 00 00 00 r2 = *(u32 *)(r4 + 0x4)
+  145405:       7b 2a 88 fe 00 00 00 00 *(u64 *)(r10 - 0x178) = r2
+  145406:       61 42 0c 00 00 00 00 00 r2 = *(u32 *)(r4 + 0xc)
+  145407:       7b 2a 78 fe 00 00 00 00 *(u64 *)(r10 - 0x188) = r2
+  145408:       61 42 08 00 00 00 00 00 r2 = *(u32 *)(r4 + 0x8)
+  145409:       7b 2a 80 fe 00 00 00 00 *(u64 *)(r10 - 0x180) = r2
+  145410:       72 0a df fe ff 00 00 00 *(u8 *)(r10 - 0x121) = 0xff
+  145411:       7b 9a e8 fe 00 00 00 00 *(u64 *)(r10 - 0x118) = r9
+  145412:       7b 8a e0 fe 00 00 00 00 *(u64 *)(r10 - 0x120) = r8
+  145413:       bf a2 00 00 00 00 00 00 r2 = r10
+  145414:       07 02 00 00 df fe ff ff r2 += -0x121
+  145415:       7b 2a 08 f0 00 00 00 00 *(u64 *)(r10 - 0xff8) = r2
+  145416:       7b 1a 00 f0 00 00 00 00 *(u64 *)(r10 - 0x1000) = r1
+  145417:       bf a1 00 00 00 00 00 00 r1 = r10
+  145418:       07 01 00 00 78 ff ff ff r1 += -0x88
+  145419:       bf a3 00 00 00 00 00 00 r3 = r10
+  145420:       07 03 00 00 e0 fe ff ff r3 += -0x120
+  145421:       bf a5 00 00 00 00 00 00 r5 = r10
+  145422:       79 a2 a0 fe 00 00 00 00 r2 = *(u64 *)(r10 - 0x160)
+  145423:       85 10 00 00 dd 65 ff ff call -0x9a23
+  145424:       79 a9 88 ff 00 00 00 00 r9 = *(u64 *)(r10 - 0x78)
+  145425:       79 a8 80 ff 00 00 00 00 r8 = *(u64 *)(r10 - 0x80)
+  145426:       79 a7 78 ff 00 00 00 00 r7 = *(u64 *)(r10 - 0x88)
+  145427:       15 07 e0 ff 00 00 00 00 if r7 == 0x0 goto -0x20 <.text+0x11be80>
+  145428:       bf a1 00 00 00 00 00 00 r1 = r10
+  145429:       07 01 00 00 08 ff ff ff r1 += -0xf8
+  145430:       bf a2 00 00 00 00 00 00 r2 = r10
+  145431:       07 02 00 00 90 ff ff ff r2 += -0x70
+  145432:       b7 03 00 00 70 00 00 00 r3 = 0x70
+  145433:       85 10 00 00 f6 68 00 00 call 0x68f6
+  145434:       7b 9a 00 ff 00 00 00 00 *(u64 *)(r10 - 0x100) = r9
+  145435:       7b 8a f8 fe 00 00 00 00 *(u64 *)(r10 - 0x108) = r8
+  145436:       7b 7a f0 fe 00 00 00 00 *(u64 *)(r10 - 0x110) = r7
+  145437:       71 a1 df fe 00 00 00 00 r1 = *(u8 *)(r10 - 0x121)
+  145438:       73 1a 98 ff 00 00 00 00 *(u8 *)(r10 - 0x68) = r1
+  145439:       79 a1 e8 fe 00 00 00 00 r1 = *(u64 *)(r10 - 0x118)
+  145440:       7b 1a 90 ff 00 00 00 00 *(u64 *)(r10 - 0x70) = r1
+  145441:       79 a1 e0 fe 00 00 00 00 r1 = *(u64 *)(r10 - 0x120)
+  145442:       7b 1a 88 ff 00 00 00 00 *(u64 *)(r10 - 0x78) = r1
+  145443:       bf a1 00 00 00 00 00 00 r1 = r10
+  145444:       07 01 00 00 f0 fe ff ff r1 += -0x110
+  145445:       7b 1a 80 ff 00 00 00 00 *(u64 *)(r10 - 0x80) = r1
+  145446:       79 a7 a0 fe 00 00 00 00 r7 = *(u64 *)(r10 - 0x160)
+  145447:       7b 7a 78 ff 00 00 00 00 *(u64 *)(r10 - 0x88) = r7
+  145448:       79 a1 78 fe 00 00 00 00 r1 = *(u64 *)(r10 - 0x188)
+  145449:       7b 1a 10 f0 00 00 00 00 *(u64 *)(r10 - 0xff0) = r1
+  145450:       79 a1 80 fe 00 00 00 00 r1 = *(u64 *)(r10 - 0x180)
+  145451:       7b 1a 08 f0 00 00 00 00 *(u64 *)(r10 - 0xff8) = r1
+  145452:       79 a1 88 fe 00 00 00 00 r1 = *(u64 *)(r10 - 0x178)
+  145453:       7b 1a 00 f0 00 00 00 00 *(u64 *)(r10 - 0x1000) = r1
+  145454:       bf a1 00 00 00 00 00 00 r1 = r10
+  145455:       07 01 00 00 c8 fe ff ff r1 += -0x138
+  145456:       bf a2 00 00 00 00 00 00 r2 = r10
+  145457:       07 02 00 00 78 ff ff ff r2 += -0x88
+  145458:       bf a5 00 00 00 00 00 00 r5 = r10
+  145459:       79 a3 98 fe 00 00 00 00 r3 = *(u64 *)(r10 - 0x168)
+  145460:       79 a4 90 fe 00 00 00 00 r4 = *(u64 *)(r10 - 0x170)
+  145461:       85 10 00 00 16 66 fe ff call -0x199ea
+  145462:       79 a8 c8 fe 00 00 00 00 r8 = *(u64 *)(r10 - 0x138)
+  145463:       bf 73 00 00 00 00 00 00 r3 = r7
+  145464:       55 08 08 00 02 00 00 00 if r8 != 0x2 goto +0x8 <.text+0x11c0e8>
+  145465:       bf a1 00 00 00 00 00 00 r1 = r10
+  145466:       07 01 00 00 b8 fe ff ff r1 += -0x148
+  145467:       bf a2 00 00 00 00 00 00 r2 = r10
+  145468:       07 02 00 00 f0 fe ff ff r2 += -0x110
+  145469:       85 10 00 00 78 6a ff ff call -0x9588
+  145470:       79 a9 c0 fe 00 00 00 00 r9 = *(u64 *)(r10 - 0x140)
+  145471:       79 a8 b8 fe 00 00 00 00 r8 = *(u64 *)(r10 - 0x148)
+  145472:       05 00 b3 ff 00 00 00 00 goto -0x4d <.text+0x11be80>
+  145473:       79 a9 d0 fe 00 00 00 00 r9 = *(u64 *)(r10 - 0x130)
+  145474:       05 00 b1 ff 00 00 00 00 goto -0x4f <.text+0x11be80>
+  145475:       bf 48 00 00 00 00 00 00 r8 = r4
+  145476:       bf 39 00 00 00 00 00 00 r9 = r3
+  145477:       bf 27 00 00 00 00 00 00 r7 = r2
+  145478:       bf 16 00 00 00 00 00 00 r6 = r1
+  145479:       18 01 00 00 6a 63 15 00 00 00 00 00 00 00 00 00 r1 = 0x15636a ll
+  145481:       b7 02 00 00 28 00 00 00 r2 = 0x28
+  145482:       85 10 00 00 ff ff ff ff call -0x1
+  145483:       72 0a ef fd ff 00 00 00 *(u8 *)(r10 - 0x211) = 0xff
+  145484:       7b 8a f8 fd 00 00 00 00 *(u64 *)(r10 - 0x208) = r8
+  145485:       7b 9a f0 fd 00 00 00 00 *(u64 *)(r10 - 0x210) = r9
+  145486:       bf a1 00 00 00 00 00 00 r1 = r10
+  145487:       07 01 00 00 ef fd ff ff r1 += -0x211
+  145488:       7b 1a 08 f0 00 00 00 00 *(u64 *)(r10 - 0xff8) = r1
+  145489:       bf a1 00 00 00 00 00 00 r1 = r10
+  145490:       07 01 00 00 00 ff ff ff r1 += -0x100
+
+===== CONTROL DE FLUJO: PC 145339 A 147000 =====
+
+ JUMP PC 145339 DESTINO 145342 IGUAL EN LOCAL: True
+ MAIN:   145339:        55 08 02 00 02 00 00 00 if r8 != 0x2 goto +0x2 <.text+0x11bcd0>
+ LOCAL:   145339:       55 08 02 00 02 00 00 00 if r8 != 0x2 goto +0x2 <.text+0x11bcd0>
+
+ JUMP PC 145341 DESTINO 145354 IGUAL EN LOCAL: True
+ MAIN:   145341:        05 00 0c 00 00 00 00 00 goto +0xc <.text+0x11bd30>
+ LOCAL:   145341:       05 00 0c 00 00 00 00 00 goto +0xc <.text+0x11bd30>
+
+ CALL PC 145346 DESTINO 16304 IGUAL EN LOCAL: True
+ MAIN:   145346:        85 10 00 00 b0 3f 00 00 call 0x3fb0
+ LOCAL:   145346:       85 10 00 00 b0 3f 00 00 call 0x3fb0
+
+ CALL PC 145351 DESTINO 16781 IGUAL EN LOCAL: True
+ MAIN:   145351:        85 10 00 00 8d 41 00 00 call 0x418d
+ LOCAL:   145351:       85 10 00 00 8d 41 00 00 call 0x418d
+
+ JUMP PC 145356 DESTINO 145357 IGUAL EN LOCAL: True
+ MAIN:   145356:        95 00 00 00 00 00 00 00 exit
+ LOCAL:   145356:       95 00 00 00 00 00 00 00 exit
+
+ CALL PC 145365 DESTINO -1 IGUAL EN LOCAL: True
+ MAIN:   145365:        85 10 00 00 ff ff ff ff call -0x1
+ LOCAL:   145365:       85 10 00 00 ff ff ff ff call -0x1
+
+ JUMP PC 145367 DESTINO 145376 IGUAL EN LOCAL: True
+ MAIN:   145367:        a5 01 08 00 02 00 00 00 if r1 < 0x2 goto +0x8 <.text+0x11bde0>
+ LOCAL:   145367:       a5 01 08 00 02 00 00 00 if r1 < 0x2 goto +0x8 <.text+0x11bde0>
+
+ JUMP PC 145370 DESTINO 145376 IGUAL EN LOCAL: True
+ MAIN:   145370:        15 02 05 00 02 00 00 00 if r2 == 0x2 goto +0x5 <.text+0x11bde0>
+ LOCAL:   145370:       15 02 05 00 02 00 00 00 if r2 == 0x2 goto +0x5 <.text+0x11bde0>
+
+ JUMP PC 145373 DESTINO 145376 IGUAL EN LOCAL: True
+ MAIN:   145373:        15 02 02 00 04 00 00 00 if r2 == 0x4 goto +0x2 <.text+0x11bde0>
+ LOCAL:   145373:       15 02 02 00 04 00 00 00 if r2 == 0x4 goto +0x2 <.text+0x11bde0>
+
+ JUMP PC 145375 DESTINO 145399 IGUAL EN LOCAL: True
+ MAIN:   145375:        55 02 17 00 0c 00 00 00 if r2 != 0xc goto +0x17 <.text+0x11be98>
+ LOCAL:   145375:       55 02 17 00 0c 00 00 00 if r2 != 0xc goto +0x17 <.text+0x11be98>
+
+ CALL PC 145378 DESTINO 22082 IGUAL EN LOCAL: True
+ MAIN:   145378:        85 10 00 00 42 56 00 00 call 0x5642
+ LOCAL:   145378:       85 10 00 00 42 56 00 00 call 0x5642
+
+ JUMP PC 145383 DESTINO 145390 IGUAL EN LOCAL: True
+ MAIN:   145383:        a5 02 06 00 02 00 00 00 if r2 < 0x2 goto +0x6 <.text+0x11be50>
+ LOCAL:   145383:       a5 02 06 00 02 00 00 00 if r2 < 0x2 goto +0x6 <.text+0x11be50>
+
+ JUMP PC 145384 DESTINO 145390 IGUAL EN LOCAL: True
+ MAIN:   145384:        15 01 05 00 00 00 00 00 if r1 == 0x0 goto +0x5 <.text+0x11be50>
+ LOCAL:   145384:       15 01 05 00 00 00 00 00 if r1 == 0x0 goto +0x5 <.text+0x11be50>
+
+ JUMP PC 145387 DESTINO 145390 IGUAL EN LOCAL: True
+ MAIN:   145387:        15 02 02 00 00 00 00 00 if r2 == 0x0 goto +0x2 <.text+0x11be50>
+ LOCAL:   145387:       15 02 02 00 00 00 00 00 if r2 == 0x0 goto +0x2 <.text+0x11be50>
+
+ CALLX PC 145389 DESTINO None IGUAL EN LOCAL: True
+ MAIN:   145389:        8d 00 00 00 02 00 00 00 callx r0
+ LOCAL:   145389:       8d 00 00 00 02 00 00 00 callx r0
+
+ CALL PC 145393 DESTINO 17698 IGUAL EN LOCAL: True
+ MAIN:   145393:        85 10 00 00 22 45 00 00 call 0x4522
+ LOCAL:   145393:       85 10 00 00 22 45 00 00 call 0x4522
+
+ JUMP PC 145398 DESTINO 145399 IGUAL EN LOCAL: True
+ MAIN:   145398:        95 00 00 00 00 00 00 00 exit
+ LOCAL:   145398:       95 00 00 00 00 00 00 00 exit
+
+ CALL PC 145423 DESTINO -39459 IGUAL EN LOCAL: True
+ MAIN:   145423:        85 10 00 00 dd 65 ff ff call -0x9a23
+ LOCAL:   145423:       85 10 00 00 dd 65 ff ff call -0x9a23
+
+ JUMP PC 145427 DESTINO 145396 IGUAL EN LOCAL: True
+ MAIN:   145427:        15 07 e0 ff 00 00 00 00 if r7 == 0x0 goto -0x20 <.text+0x11be80>
+ LOCAL:   145427:       15 07 e0 ff 00 00 00 00 if r7 == 0x0 goto -0x20 <.text+0x11be80>
+
+ CALL PC 145433 DESTINO 26870 IGUAL EN LOCAL: True
+ MAIN:   145433:        85 10 00 00 f6 68 00 00 call 0x68f6
+ LOCAL:   145433:       85 10 00 00 f6 68 00 00 call 0x68f6
+
+ CALL PC 145461 DESTINO -104938 IGUAL EN LOCAL: True
+ MAIN:   145461:        85 10 00 00 16 66 fe ff call -0x199ea
+ LOCAL:   145461:       85 10 00 00 16 66 fe ff call -0x199ea
+
+ JUMP PC 145464 DESTINO 145473 IGUAL EN LOCAL: True
+ MAIN:   145464:        55 08 08 00 02 00 00 00 if r8 != 0x2 goto +0x8 <.text+0x11c0e8>
+ LOCAL:   145464:       55 08 08 00 02 00 00 00 if r8 != 0x2 goto +0x8 <.text+0x11c0e8>
+
+ CALL PC 145469 DESTINO -38280 IGUAL EN LOCAL: True
+ MAIN:   145469:        85 10 00 00 78 6a ff ff call -0x9588
+ LOCAL:   145469:       85 10 00 00 78 6a ff ff call -0x9588
+
+ JUMP PC 145472 DESTINO 145396 IGUAL EN LOCAL: True
+ MAIN:   145472:        05 00 b3 ff 00 00 00 00 goto -0x4d <.text+0x11be80>
+ LOCAL:   145472:       05 00 b3 ff 00 00 00 00 goto -0x4d <.text+0x11be80>
+
+ JUMP PC 145474 DESTINO 145396 IGUAL EN LOCAL: True
+ MAIN:   145474:        05 00 b1 ff 00 00 00 00 goto -0x4f <.text+0x11be80>
+ LOCAL:   145474:       05 00 b1 ff 00 00 00 00 goto -0x4f <.text+0x11be80>
+
+ CALL PC 145482 DESTINO -1 IGUAL EN LOCAL: True
+ MAIN:   145482:        85 10 00 00 ff ff ff ff call -0x1
+ LOCAL:   145482:       85 10 00 00 ff ff ff ff call -0x1
+
+ CALL PC 145495 DESTINO -32578 IGUAL EN LOCAL: True
+ MAIN:   145495:        85 10 00 00 be 80 ff ff call -0x7f42
+ LOCAL:   145495:       85 10 00 00 be 80 ff ff call -0x7f42
+
+ JUMP PC 145497 DESTINO 145501 IGUAL EN LOCAL: True
+ MAIN:   145497:        55 08 03 00 02 00 00 00 if r8 != 0x2 goto +0x3 <.text+0x11c1c8>
+ LOCAL:   145497:       55 08 03 00 02 00 00 00 if r8 != 0x2 goto +0x3 <.text+0x11c1c8>
+
+ JUMP PC 145500 DESTINO 145538 IGUAL EN LOCAL: True
+ MAIN:   145500:        05 00 25 00 00 00 00 00 goto +0x25 <.text+0x11c2f0>
+ LOCAL:   145500:       05 00 25 00 00 00 00 00 goto +0x25 <.text+0x11c2f0>
+
+ CALL PC 145511 DESTINO 26792 IGUAL EN LOCAL: True
+ MAIN:   145511:        85 10 00 00 a8 68 00 00 call 0x68a8
+ LOCAL:   145511:       85 10 00 00 a8 68 00 00 call 0x68a8
+
+ CALL PC 145535 DESTINO -31195 IGUAL EN LOCAL: True
+ MAIN:   145535:        85 10 00 00 25 86 ff ff call -0x79db
+ LOCAL:   145535:       85 10 00 00 25 86 ff ff call -0x79db
+
+ JUMP PC 145540 DESTINO 145541 IGUAL EN LOCAL: True
+ MAIN:   145540:        95 00 00 00 00 00 00 00 exit
+ LOCAL:   145540:       95 00 00 00 00 00 00 00 exit
+
+ CALL PC 145549 DESTINO -1 IGUAL EN LOCAL: True
+ MAIN:   145549:        85 10 00 00 ff ff ff ff call -0x1
+ LOCAL:   145549:       85 10 00 00 ff ff ff ff call -0x1
+
+ JUMP PC 145551 DESTINO 145573 IGUAL EN LOCAL: True
+ MAIN:   145551:        25 01 15 00 04 00 00 00 if r1 > 0x4 goto +0x15 <.text+0x11c408>
+ LOCAL:   145551:       25 01 15 00 04 00 00 00 if r1 > 0x4 goto +0x15 <.text+0x11c408>
+
+ CALL PC 145554 DESTINO 21906 IGUAL EN LOCAL: True
+ MAIN:   145554:        85 10 00 00 92 55 00 00 call 0x5592
+ LOCAL:   145554:       85 10 00 00 92 55 00 00 call 0x5592
+
+ JUMP PC 145559 DESTINO 145566 IGUAL EN LOCAL: True
+ MAIN:   145559:        a5 02 06 00 02 00 00 00 if r2 < 0x2 goto +0x6 <.text+0x11c3d0>
+ LOCAL:   145559:       a5 02 06 00 02 00 00 00 if r2 < 0x2 goto +0x6 <.text+0x11c3d0>
+
+ JUMP PC 145560 DESTINO 145566 IGUAL EN LOCAL: True
+ MAIN:   145560:        15 01 05 00 00 00 00 00 if r1 == 0x0 goto +0x5 <.text+0x11c3d0>
+ LOCAL:   145560:       15 01 05 00 00 00 00 00 if r1 == 0x0 goto +0x5 <.text+0x11c3d0>
+
+ JUMP PC 145563 DESTINO 145566 IGUAL EN LOCAL: True
+ MAIN:   145563:        15 02 02 00 00 00 00 00 if r2 == 0x0 goto +0x2 <.text+0x11c3d0>
+ LOCAL:   145563:       15 02 02 00 00 00 00 00 if r2 == 0x0 goto +0x2 <.text+0x11c3d0>
+
+ CALLX PC 145565 DESTINO None IGUAL EN LOCAL: True
+ MAIN:   145565:        8d 00 00 00 02 00 00 00 callx r0
+ LOCAL:   145565:       8d 00 00 00 02 00 00 00 callx r0
+
+ CALL PC 145569 DESTINO 17522 IGUAL EN LOCAL: True
+ MAIN:   145569:        85 10 00 00 72 44 00 00 call 0x4472
+ LOCAL:   145569:       85 10 00 00 72 44 00 00 call 0x4472
+
+ JUMP PC 145572 DESTINO 145627 IGUAL EN LOCAL: True
+ MAIN:   145572:        05 00 36 00 00 00 00 00 goto +0x36 <.text+0x11c5b8>
+ LOCAL:   145572:       05 00 36 00 00 00 00 00 goto +0x36 <.text+0x11c5b8>
+
+ CALL PC 145585 DESTINO -38335 IGUAL EN LOCAL: True
+ MAIN:   145585:        85 10 00 00 41 6a ff ff call -0x95bf
+ LOCAL:   145585:       85 10 00 00 41 6a ff ff call -0x95bf
+
+ JUMP PC 145589 DESTINO 145627 IGUAL EN LOCAL: True
+ MAIN:   145589:        15 09 25 00 00 00 00 00 if r9 == 0x0 goto +0x25 <.text+0x11c5b8>
+ LOCAL:   145589:       15 09 25 00 00 00 00 00 if r9 == 0x0 goto +0x25 <.text+0x11c5b8>
+
+ CALL PC 145595 DESTINO 26708 IGUAL EN LOCAL: True
+ MAIN:   145595:        85 10 00 00 54 68 00 00 call 0x6854
+ LOCAL:   145595:       85 10 00 00 54 68 00 00 call 0x6854
+
+ CALL PC 145614 DESTINO -104542 IGUAL EN LOCAL: True
+ MAIN:   145614:        85 10 00 00 a2 67 fe ff call -0x1985e
+ LOCAL:   145614:       85 10 00 00 a2 67 fe ff call -0x1985e
+
+ JUMP PC 145616 DESTINO 145626 IGUAL EN LOCAL: True
+ MAIN:   145616:        55 07 09 00 02 00 00 00 if r7 != 0x2 goto +0x9 <.text+0x11c5b0>
+ LOCAL:   145616:       55 07 09 00 02 00 00 00 if r7 != 0x2 goto +0x9 <.text+0x11c5b0>
+
+ CALL PC 145622 DESTINO -37982 IGUAL EN LOCAL: True
+ MAIN:   145622:        85 10 00 00 a2 6b ff ff call -0x945e
+ LOCAL:   145622:       85 10 00 00 a2 6b ff ff call -0x945e
+
+ JUMP PC 145625 DESTINO 145627 IGUAL EN LOCAL: True
+ MAIN:   145625:        05 00 01 00 00 00 00 00 goto +0x1 <.text+0x11c5b8>
+ LOCAL:   145625:       05 00 01 00 00 00 00 00 goto +0x1 <.text+0x11c5b8>
+
+ JUMP PC 145629 DESTINO 145630 IGUAL EN LOCAL: True
+ MAIN:   145629:        95 00 00 00 00 00 00 00 exit
+ LOCAL:   145629:       95 00 00 00 00 00 00 00 exit
+
+ CALL PC 145638 DESTINO -1 IGUAL EN LOCAL: True
+ MAIN:   145638:        85 10 00 00 ff ff ff ff call -0x1
+ LOCAL:   145638:       85 10 00 00 ff ff ff ff call -0x1
+
+ JUMP PC 145640 DESTINO 145650 IGUAL EN LOCAL: True
+ MAIN:   145640:        a5 01 09 00 02 00 00 00 if r1 < 0x2 goto +0x9 <.text+0x11c670>
+ LOCAL:   145640:       a5 01 09 00 02 00 00 00 if r1 < 0x2 goto +0x9 <.text+0x11c670>
+
+ JUMP PC 145643 DESTINO 145650 IGUAL EN LOCAL: True
+ MAIN:   145643:        15 02 06 00 02 00 00 00 if r2 == 0x2 goto +0x6 <.text+0x11c670>
+ LOCAL:   145643:       15 02 06 00 02 00 00 00 if r2 == 0x2 goto +0x6 <.text+0x11c670>
+
+ JUMP PC 145644 DESTINO 145650 IGUAL EN LOCAL: True
+ MAIN:   145644:        15 02 05 00 04 00 00 00 if r2 == 0x4 goto +0x5 <.text+0x11c670>
+ LOCAL:   145644:       15 02 05 00 04 00 00 00 if r2 == 0x4 goto +0x5 <.text+0x11c670>
+
+ JUMP PC 145645 DESTINO 145650 IGUAL EN LOCAL: True
+ MAIN:   145645:        15 02 04 00 06 00 00 00 if r2 == 0x6 goto +0x4 <.text+0x11c670>
+ LOCAL:   145645:       15 02 04 00 06 00 00 00 if r2 == 0x6 goto +0x4 <.text+0x11c670>
+
+ JUMP PC 145648 DESTINO 145650 IGUAL EN LOCAL: True
+ MAIN:   145648:        15 02 01 00 08 00 00 00 if r2 == 0x8 goto +0x1 <.text+0x11c670>
+ LOCAL:   145648:       15 02 01 00 08 00 00 00 if r2 == 0x8 goto +0x1 <.text+0x11c670>
+
+ JUMP PC 145649 DESTINO 145673 IGUAL EN LOCAL: True
+ MAIN:   145649:        55 02 17 00 0c 00 00 00 if r2 != 0xc goto +0x17 <.text+0x11c728>
+ LOCAL:   145649:       55 02 17 00 0c 00 00 00 if r2 != 0xc goto +0x17 <.text+0x11c728>
+
+ CALL PC 145652 DESTINO 21808 IGUAL EN LOCAL: True
+ MAIN:   145652:        85 10 00 00 30 55 00 00 call 0x5530
+ LOCAL:   145652:       85 10 00 00 30 55 00 00 call 0x5530
+
+ JUMP PC 145657 DESTINO 145664 IGUAL EN LOCAL: True
+ MAIN:   145657:        a5 02 06 00 02 00 00 00 if r2 < 0x2 goto +0x6 <.text+0x11c6e0>
+ LOCAL:   145657:       a5 02 06 00 02 00 00 00 if r2 < 0x2 goto +0x6 <.text+0x11c6e0>
+
+ JUMP PC 145658 DESTINO 145664 IGUAL EN LOCAL: True
+ MAIN:   145658:        15 01 05 00 00 00 00 00 if r1 == 0x0 goto +0x5 <.text+0x11c6e0>
+ LOCAL:   145658:       15 01 05 00 00 00 00 00 if r1 == 0x0 goto +0x5 <.text+0x11c6e0>
+
+ JUMP PC 145661 DESTINO 145664 IGUAL EN LOCAL: True
+ MAIN:   145661:        15 02 02 00 00 00 00 00 if r2 == 0x0 goto +0x2 <.text+0x11c6e0>
+ LOCAL:   145661:       15 02 02 00 00 00 00 00 if r2 == 0x0 goto +0x2 <.text+0x11c6e0>
+
+ CALLX PC 145663 DESTINO None IGUAL EN LOCAL: True
+ MAIN:   145663:        8d 00 00 00 02 00 00 00 callx r0
+ LOCAL:   145663:       8d 00 00 00 02 00 00 00 callx r0
+
+ CALL PC 145667 DESTINO 17424 IGUAL EN LOCAL: True
+ MAIN:   145667:        85 10 00 00 10 44 00 00 call 0x4410
+ LOCAL:   145667:       85 10 00 00 10 44 00 00 call 0x4410
+
+ JUMP PC 145672 DESTINO 145673 IGUAL EN LOCAL: True
+ MAIN:   145672:        95 00 00 00 00 00 00 00 exit
+ LOCAL:   145672:       95 00 00 00 00 00 00 00 exit
+
+ CALL PC 145698 DESTINO -30594 IGUAL EN LOCAL: True
+ MAIN:   145698:        85 10 00 00 7e 88 ff ff call -0x7782
+ LOCAL:   145698:       85 10 00 00 7e 88 ff ff call -0x7782
+
+ JUMP PC 145702 DESTINO 145670 IGUAL EN LOCAL: True
+ MAIN:   145702:        15 09 df ff 00 00 00 00 if r9 == 0x0 goto -0x21 <.text+0x11c710>
+ LOCAL:   145702:       15 09 df ff 00 00 00 00 if r9 == 0x0 goto -0x21 <.text+0x11c710>
+
+ CALL PC 145708 DESTINO 26595 IGUAL EN LOCAL: True
+ MAIN:   145708:        85 10 00 00 e3 67 00 00 call 0x67e3
+ LOCAL:   145708:       85 10 00 00 e3 67 00 00 call 0x67e3
+
+ CALL PC 145727 DESTINO -88779 IGUAL EN LOCAL: True
+ MAIN:   145727:        85 10 00 00 35 a5 fe ff call -0x15acb
+ LOCAL:   145727:       85 10 00 00 35 a5 fe ff call -0x15acb
+
+ JUMP PC 145729 DESTINO 145739 IGUAL EN LOCAL: True
+ MAIN:   145729:        55 07 09 00 02 00 00 00 if r7 != 0x2 goto +0x9 <.text+0x11c938>
+ LOCAL:   145729:       55 07 09 00 02 00 00 00 if r7 != 0x2 goto +0x9 <.text+0x11c938>
+
+ CALL PC 145735 DESTINO -29400 IGUAL EN LOCAL: True
+ MAIN:   145735:        85 10 00 00 28 8d ff ff call -0x72d8
+ LOCAL:   145735:       85 10 00 00 28 8d ff ff call -0x72d8
+
+ JUMP PC 145738 DESTINO 145670 IGUAL EN LOCAL: True
+ MAIN:   145738:        05 00 bb ff 00 00 00 00 goto -0x45 <.text+0x11c710>
+ LOCAL:   145738:       05 00 bb ff 00 00 00 00 goto -0x45 <.text+0x11c710>
+
+ JUMP PC 145740 DESTINO 145670 IGUAL EN LOCAL: True
+ MAIN:   145740:        05 00 b9 ff 00 00 00 00 goto -0x47 <.text+0x11c710>
+ LOCAL:   145740:       05 00 b9 ff 00 00 00 00 goto -0x47 <.text+0x11c710>
+
+ CALL PC 145749 DESTINO -1 IGUAL EN LOCAL: True
+ MAIN:   145749:        85 10 00 00 ff ff ff ff call -0x1
+ LOCAL:   145749:       85 10 00 00 ff ff ff ff call -0x1
+
+ JUMP PC 145751 DESTINO 145761 IGUAL EN LOCAL: True
+ MAIN:   145751:        a5 01 09 00 02 00 00 00 if r1 < 0x2 goto +0x9 <.text+0x11c9e8>
+ LOCAL:   145751:       a5 01 09 00 02 00 00 00 if r1 < 0x2 goto +0x9 <.text+0x11c9e8>
+
+ JUMP PC 145754 DESTINO 145761 IGUAL EN LOCAL: True
+ MAIN:   145754:        15 02 06 00 02 00 00 00 if r2 == 0x2 goto +0x6 <.text+0x11c9e8>
+ LOCAL:   145754:       15 02 06 00 02 00 00 00 if r2 == 0x2 goto +0x6 <.text+0x11c9e8>
+
+ JUMP PC 145755 DESTINO 145761 IGUAL EN LOCAL: True
+ MAIN:   145755:        15 02 05 00 04 00 00 00 if r2 == 0x4 goto +0x5 <.text+0x11c9e8>
+ LOCAL:   145755:       15 02 05 00 04 00 00 00 if r2 == 0x4 goto +0x5 <.text+0x11c9e8>
+
+ JUMP PC 145758 DESTINO 145761 IGUAL EN LOCAL: True
+ MAIN:   145758:        a5 02 02 00 04 00 00 00 if r2 < 0x4 goto +0x2 <.text+0x11c9e8>
+ LOCAL:   145758:       a5 02 02 00 04 00 00 00 if r2 < 0x4 goto +0x2 <.text+0x11c9e8>
+
+ JUMP PC 145760 DESTINO 145784 IGUAL EN LOCAL: True
+ MAIN:   145760:        25 01 17 00 03 00 00 00 if r1 > 0x3 goto +0x17 <.text+0x11caa0>
+ LOCAL:   145760:       25 01 17 00 03 00 00 00 if r1 > 0x3 goto +0x17 <.text+0x11caa0>
+
+ CALL PC 145763 DESTINO 21697 IGUAL EN LOCAL: True
+ MAIN:   145763:        85 10 00 00 c1 54 00 00 call 0x54c1
+ LOCAL:   145763:       85 10 00 00 c1 54 00 00 call 0x54c1
+
+ JUMP PC 145768 DESTINO 145775 IGUAL EN LOCAL: True
+ MAIN:   145768:        a5 02 06 00 02 00 00 00 if r2 < 0x2 goto +0x6 <.text+0x11ca58>
+ LOCAL:   145768:       a5 02 06 00 02 00 00 00 if r2 < 0x2 goto +0x6 <.text+0x11ca58>
+
+ JUMP PC 145769 DESTINO 145775 IGUAL EN LOCAL: True
+ MAIN:   145769:        15 01 05 00 00 00 00 00 if r1 == 0x0 goto +0x5 <.text+0x11ca58>
+ LOCAL:   145769:       15 01 05 00 00 00 00 00 if r1 == 0x0 goto +0x5 <.text+0x11ca58>
+
+ JUMP PC 145772 DESTINO 145775 IGUAL EN LOCAL: True
+ MAIN:   145772:        15 02 02 00 00 00 00 00 if r2 == 0x0 goto +0x2 <.text+0x11ca58>
+ LOCAL:   145772:       15 02 02 00 00 00 00 00 if r2 == 0x0 goto +0x2 <.text+0x11ca58>
+
+ CALLX PC 145774 DESTINO None IGUAL EN LOCAL: True
+ MAIN:   145774:        8d 00 00 00 02 00 00 00 callx r0
+ LOCAL:   145774:       8d 00 00 00 02 00 00 00 callx r0
+
+ CALL PC 145778 DESTINO 17313 IGUAL EN LOCAL: True
+ MAIN:   145778:        85 10 00 00 a1 43 00 00 call 0x43a1
+ LOCAL:   145778:       85 10 00 00 a1 43 00 00 call 0x43a1
+
+ JUMP PC 145783 DESTINO 145784 IGUAL EN LOCAL: True
+ MAIN:   145783:        95 00 00 00 00 00 00 00 exit
+ LOCAL:   145783:       95 00 00 00 00 00 00 00 exit
+
+ CALL PC 145802 DESTINO -29403 IGUAL EN LOCAL: True
+ MAIN:   145802:        85 10 00 00 25 8d ff ff call -0x72db
+ LOCAL:   145802:       85 10 00 00 25 8d ff ff call -0x72db
+
+ JUMP PC 145806 DESTINO 145781 IGUAL EN LOCAL: True
+ MAIN:   145806:        15 09 e6 ff 00 00 00 00 if r9 == 0x0 goto -0x1a <.text+0x11ca88>
+ LOCAL:   145806:       15 09 e6 ff 00 00 00 00 if r9 == 0x0 goto -0x1a <.text+0x11ca88>
+
+ CALL PC 145812 DESTINO 26491 IGUAL EN LOCAL: True
+ MAIN:   145812:        85 10 00 00 7b 67 00 00 call 0x677b
+ LOCAL:   145812:       85 10 00 00 7b 67 00 00 call 0x677b
+
+ CALL PC 145829 DESTINO -88881 IGUAL EN LOCAL: True
+ MAIN:   145829:        85 10 00 00 cf a4 fe ff call -0x15b31
+ LOCAL:   145829:       85 10 00 00 cf a4 fe ff call -0x15b31
+
+ JUMP PC 145831 DESTINO 145841 IGUAL EN LOCAL: True
+ MAIN:   145831:        55 07 09 00 02 00 00 00 if r7 != 0x2 goto +0x9 <.text+0x11cc68>
+ LOCAL:   145831:       55 07 09 00 02 00 00 00 if r7 != 0x2 goto +0x9 <.text+0x11cc68>
+
+ CALL PC 145837 DESTINO -29042 IGUAL EN LOCAL: True
+ MAIN:   145837:        85 10 00 00 8e 8e ff ff call -0x7172
+ LOCAL:   145837:       85 10 00 00 8e 8e ff ff call -0x7172
+
+ JUMP PC 145840 DESTINO 145781 IGUAL EN LOCAL: True
+ MAIN:   145840:        05 00 c4 ff 00 00 00 00 goto -0x3c <.text+0x11ca88>
+ LOCAL:   145840:       05 00 c4 ff 00 00 00 00 goto -0x3c <.text+0x11ca88>
+
+ JUMP PC 145842 DESTINO 145781 IGUAL EN LOCAL: True
+ MAIN:   145842:        05 00 c2 ff 00 00 00 00 goto -0x3e <.text+0x11ca88>
+ LOCAL:   145842:       05 00 c2 ff 00 00 00 00 goto -0x3e <.text+0x11ca88>
+
+ CALL PC 145850 DESTINO -1 IGUAL EN LOCAL: True
+ MAIN:   145850:        85 10 00 00 ff ff ff ff call -0x1
+ LOCAL:   145850:       85 10 00 00 ff ff ff ff call -0x1
+
+ CALL PC 145862 DESTINO -29003 IGUAL EN LOCAL: True
+ MAIN:   145862:        85 10 00 00 b5 8e ff ff call -0x714b
+ LOCAL:   145862:       85 10 00 00 b5 8e ff ff call -0x714b
+
+ JUMP PC 145864 DESTINO 145868 IGUAL EN LOCAL: True
+ MAIN:   145864:        55 07 03 00 02 00 00 00 if r7 != 0x2 goto +0x3 <.text+0x11cd40>
+ LOCAL:   145864:       55 07 03 00 02 00 00 00 if r7 != 0x2 goto +0x3 <.text+0x11cd40>
+
+ JUMP PC 145867 DESTINO 145890 IGUAL EN LOCAL: True
+ MAIN:   145867:        05 00 16 00 00 00 00 00 goto +0x16 <.text+0x11cdf0>
+ LOCAL:   145867:       05 00 16 00 00 00 00 00 goto +0x16 <.text+0x11cdf0>
+
+ CALL PC 145877 DESTINO 26426 IGUAL EN LOCAL: True
+ MAIN:   145877:        85 10 00 00 3a 67 00 00 call 0x673a
+ LOCAL:   145877:       85 10 00 00 3a 67 00 00 call 0x673a
+
+ CALL PC 145887 DESTINO -28380 IGUAL EN LOCAL: True
+ MAIN:   145887:        85 10 00 00 24 91 ff ff call -0x6edc
+ LOCAL:   145887:       85 10 00 00 24 91 ff ff call -0x6edc
+
+ JUMP PC 145892 DESTINO 145893 IGUAL EN LOCAL: True
+ MAIN:   145892:        95 00 00 00 00 00 00 00 exit
+ LOCAL:   145892:       95 00 00 00 00 00 00 00 exit
+
+ CALL PC 145901 DESTINO -1 IGUAL EN LOCAL: True
+ MAIN:   145901:        85 10 00 00 ff ff ff ff call -0x1
+ LOCAL:   145901:       85 10 00 00 ff ff ff ff call -0x1
+
+ JUMP PC 145903 DESTINO 145972 IGUAL EN LOCAL: True
+ MAIN:   145903:        a5 01 44 00 10 00 00 00 if r1 < 0x10 goto +0x44 <.text+0x11d080>
+ LOCAL:   145903:       a5 01 44 00 10 00 00 00 if r1 < 0x10 goto +0x44 <.text+0x11d080>
+
+ JUMP PC 145905 DESTINO 145972 IGUAL EN LOCAL: True
+ MAIN:   145905:        15 01 42 00 10 00 00 00 if r1 == 0x10 goto +0x42 <.text+0x11d080>
+ LOCAL:   145905:       15 01 42 00 10 00 00 00 if r1 == 0x10 goto +0x42 <.text+0x11d080>
+
+ CALL PC 145927 DESTINO -70602 IGUAL EN LOCAL: True
+ MAIN:   145927:        85 10 00 00 36 ec fe ff call -0x113ca
+ LOCAL:   145927:       85 10 00 00 36 ec fe ff call -0x113ca
+
+ JUMP PC 145931 DESTINO 145994 IGUAL EN LOCAL: True
+ MAIN:   145931:        15 09 3e 00 00 00 00 00 if r9 == 0x0 goto +0x3e <.text+0x11d130>
+ LOCAL:   145931:       15 09 3e 00 00 00 00 00 if r9 == 0x0 goto +0x3e <.text+0x11d130>
+
+ CALL PC 145937 DESTINO 26366 IGUAL EN LOCAL: True
+ MAIN:   145937:        85 10 00 00 fe 66 00 00 call 0x66fe
+ LOCAL:   145937:       85 10 00 00 fe 66 00 00 call 0x66fe
+
+ CALL PC 145960 DESTINO -131968 IGUAL EN LOCAL: True
+ MAIN:   145960:        85 10 00 00 80 fc fd ff call -0x20380
+ LOCAL:   145960:       85 10 00 00 80 fc fd ff call -0x20380
+
+ JUMP PC 145962 DESTINO 145993 IGUAL EN LOCAL: True
+ MAIN:   145962:        55 06 1e 00 02 00 00 00 if r6 != 0x2 goto +0x1e <.text+0x11d128>
+ LOCAL:   145962:       55 06 1e 00 02 00 00 00 if r6 != 0x2 goto +0x1e <.text+0x11d128>
+
+ CALL PC 145968 DESTINO -14185 IGUAL EN LOCAL: True
+ MAIN:   145968:        85 10 00 00 97 c8 ff ff call -0x3769
+ LOCAL:   145968:       85 10 00 00 97 c8 ff ff call -0x3769
+
+ JUMP PC 145971 DESTINO 145994 IGUAL EN LOCAL: True
+ MAIN:   145971:        05 00 16 00 00 00 00 00 goto +0x16 <.text+0x11d130>
+ LOCAL:   145971:       05 00 16 00 00 00 00 00 goto +0x16 <.text+0x11d130>
+
+ CALL PC 145974 DESTINO 21486 IGUAL EN LOCAL: True
+ MAIN:   145974:        85 10 00 00 ee 53 00 00 call 0x53ee
+ LOCAL:   145974:       85 10 00 00 ee 53 00 00 call 0x53ee
+
+ JUMP PC 145979 DESTINO 145986 IGUAL EN LOCAL: True
+ MAIN:   145979:        a5 02 06 00 02 00 00 00 if r2 < 0x2 goto +0x6 <.text+0x11d0f0>
+ LOCAL:   145979:       a5 02 06 00 02 00 00 00 if r2 < 0x2 goto +0x6 <.text+0x11d0f0>
+
+ JUMP PC 145980 DESTINO 145986 IGUAL EN LOCAL: True
+ MAIN:   145980:        15 01 05 00 00 00 00 00 if r1 == 0x0 goto +0x5 <.text+0x11d0f0>
+ LOCAL:   145980:       15 01 05 00 00 00 00 00 if r1 == 0x0 goto +0x5 <.text+0x11d0f0>
+
+ JUMP PC 145983 DESTINO 145986 IGUAL EN LOCAL: True
+ MAIN:   145983:        15 02 02 00 00 00 00 00 if r2 == 0x0 goto +0x2 <.text+0x11d0f0>
+ LOCAL:   145983:       15 02 02 00 00 00 00 00 if r2 == 0x0 goto +0x2 <.text+0x11d0f0>
+
+ CALLX PC 145985 DESTINO None IGUAL EN LOCAL: True
+ MAIN:   145985:        8d 00 00 00 02 00 00 00 callx r0
+ LOCAL:   145985:       8d 00 00 00 02 00 00 00 callx r0
+
+ CALL PC 145989 DESTINO 17102 IGUAL EN LOCAL: True
+ MAIN:   145989:        85 10 00 00 ce 42 00 00 call 0x42ce
+ LOCAL:   145989:       85 10 00 00 ce 42 00 00 call 0x42ce
+
+ JUMP PC 145992 DESTINO 145994 IGUAL EN LOCAL: True
+ MAIN:   145992:        05 00 01 00 00 00 00 00 goto +0x1 <.text+0x11d130>
+ LOCAL:   145992:       05 00 01 00 00 00 00 00 goto +0x1 <.text+0x11d130>
+
+ JUMP PC 145997 DESTINO 145998 IGUAL EN LOCAL: True
+ MAIN:   145997:        95 00 00 00 00 00 00 00 exit
+ LOCAL:   145997:       95 00 00 00 00 00 00 00 exit
+
+ CALL PC 146006 DESTINO -1 IGUAL EN LOCAL: True
+ MAIN:   146006:        85 10 00 00 ff ff ff ff call -0x1
+ LOCAL:   146006:       85 10 00 00 ff ff ff ff call -0x1
+
+ CALL PC 146015 DESTINO -14060 IGUAL EN LOCAL: True
+ MAIN:   146015:        85 10 00 00 14 c9 ff ff call -0x36ec
+ LOCAL:   146015:       85 10 00 00 14 c9 ff ff call -0x36ec
+
+ JUMP PC 146018 DESTINO 146037 IGUAL EN LOCAL: True
+ MAIN:   146018:        55 02 12 00 02 00 00 00 if r2 != 0x2 goto +0x12 <.text+0x11d288>
+ LOCAL:   146018:       55 02 12 00 02 00 00 00 if r2 != 0x2 goto +0x12 <.text+0x11d288>
+
+ JUMP PC 146023 DESTINO 146030 IGUAL EN LOCAL: True
+ MAIN:   146023:        a5 03 06 00 02 00 00 00 if r3 < 0x2 goto +0x6 <.text+0x11d250>
+ LOCAL:   146023:       a5 03 06 00 02 00 00 00 if r3 < 0x2 goto +0x6 <.text+0x11d250>
+
+ JUMP PC 146024 DESTINO 146030 IGUAL EN LOCAL: True
+ MAIN:   146024:        15 02 05 00 00 00 00 00 if r2 == 0x0 goto +0x5 <.text+0x11d250>
+ LOCAL:   146024:       15 02 05 00 00 00 00 00 if r2 == 0x0 goto +0x5 <.text+0x11d250>
+
+ JUMP PC 146027 DESTINO 146030 IGUAL EN LOCAL: True
+ MAIN:   146027:        15 02 02 00 00 00 00 00 if r2 == 0x0 goto +0x2 <.text+0x11d250>
+ LOCAL:   146027:       15 02 02 00 00 00 00 00 if r2 == 0x0 goto +0x2 <.text+0x11d250>
+
+ CALLX PC 146029 DESTINO None IGUAL EN LOCAL: True
+ MAIN:   146029:        8d 00 00 00 02 00 00 00 callx r0
+ LOCAL:   146029:       8d 00 00 00 02 00 00 00 callx r0
+
+ CALL PC 146033 DESTINO 17058 IGUAL EN LOCAL: True
+ MAIN:   146033:        85 10 00 00 a2 42 00 00 call 0x42a2
+ LOCAL:   146033:       85 10 00 00 a2 42 00 00 call 0x42a2
+
+ JUMP PC 146036 DESTINO 146109 IGUAL EN LOCAL: True
+ MAIN:   146036:        05 00 48 00 00 00 00 00 goto +0x48 <.text+0x11d4c8>
+ LOCAL:   146036:       05 00 48 00 00 00 00 00 goto +0x48 <.text+0x11d4c8>
+
+ CALL PC 146063 DESTINO -18101 IGUAL EN LOCAL: True
+ MAIN:   146063:        85 10 00 00 4b b9 ff ff call -0x46b5
+ LOCAL:   146063:       85 10 00 00 4b b9 ff ff call -0x46b5
+
+ JUMP PC 146067 DESTINO 146109 IGUAL EN LOCAL: True
+ MAIN:   146067:        15 09 29 00 00 00 00 00 if r9 == 0x0 goto +0x29 <.text+0x11d4c8>
+ LOCAL:   146067:       15 09 29 00 00 00 00 00 if r9 == 0x0 goto +0x29 <.text+0x11d4c8>
+
+ CALL PC 146073 DESTINO 26230 IGUAL EN LOCAL: True
+ MAIN:   146073:        85 10 00 00 76 66 00 00 call 0x6676
+ LOCAL:   146073:       85 10 00 00 76 66 00 00 call 0x6676
+
+ CALL PC 146096 DESTINO -99309 IGUAL EN LOCAL: True
+ MAIN:   146096:        85 10 00 00 13 7c fe ff call -0x183ed
+ LOCAL:   146096:       85 10 00 00 13 7c fe ff call -0x183ed
+
+ JUMP PC 146098 DESTINO 146108 IGUAL EN LOCAL: True
+ MAIN:   146098:        55 07 09 00 02 00 00 00 if r7 != 0x2 goto +0x9 <.text+0x11d4c0>
+ LOCAL:   146098:       55 07 09 00 02 00 00 00 if r7 != 0x2 goto +0x9 <.text+0x11d4c0>
+
+ CALL PC 146104 DESTINO -14321 IGUAL EN LOCAL: True
+ MAIN:   146104:        85 10 00 00 0f c8 ff ff call -0x37f1
+ LOCAL:   146104:       85 10 00 00 0f c8 ff ff call -0x37f1
+
+ JUMP PC 146107 DESTINO 146109 IGUAL EN LOCAL: True
+ MAIN:   146107:        05 00 01 00 00 00 00 00 goto +0x1 <.text+0x11d4c8>
+ LOCAL:   146107:       05 00 01 00 00 00 00 00 goto +0x1 <.text+0x11d4c8>
+
+ JUMP PC 146111 DESTINO 146112 IGUAL EN LOCAL: True
+ MAIN:   146111:        95 00 00 00 00 00 00 00 exit
+ LOCAL:   146111:       95 00 00 00 00 00 00 00 exit
+
+ CALL PC 146120 DESTINO -1 IGUAL EN LOCAL: True
+ MAIN:   146120:        85 10 00 00 ff ff ff ff call -0x1
+ LOCAL:   146120:       85 10 00 00 ff ff ff ff call -0x1
+
+ CALL PC 146129 DESTINO -14174 IGUAL EN LOCAL: True
+ MAIN:   146129:        85 10 00 00 a2 c8 ff ff call -0x375e
+ LOCAL:   146129:       85 10 00 00 a2 c8 ff ff call -0x375e
+
+ JUMP PC 146132 DESTINO 146146 IGUAL EN LOCAL: True
+ MAIN:   146132:        15 01 0d 00 02 00 00 00 if r1 == 0x2 goto +0xd <.text+0x11d5f0>
+ LOCAL:   146132:       15 01 0d 00 02 00 00 00 if r1 == 0x2 goto +0xd <.text+0x11d5f0>
+
+ JUMP PC 146142 DESTINO 146167 IGUAL EN LOCAL: True
+ MAIN:   146142:        25 02 18 00 01 00 00 00 if r2 > 0x1 goto +0x18 <.text+0x11d698>
+ LOCAL:   146142:       25 02 18 00 01 00 00 00 if r2 > 0x1 goto +0x18 <.text+0x11d698>
+
+ CALL PC 146145 DESTINO 21315 IGUAL EN LOCAL: True
+ MAIN:   146145:        85 10 00 00 43 53 00 00 call 0x5343
+ LOCAL:   146145:       85 10 00 00 43 53 00 00 call 0x5343
+
+ JUMP PC 146150 DESTINO 146157 IGUAL EN LOCAL: True
+ MAIN:   146150:        a5 02 06 00 02 00 00 00 if r2 < 0x2 goto +0x6 <.text+0x11d648>
+ LOCAL:   146150:       a5 02 06 00 02 00 00 00 if r2 < 0x2 goto +0x6 <.text+0x11d648>
+
+ JUMP PC 146151 DESTINO 146157 IGUAL EN LOCAL: True
+ MAIN:   146151:        15 01 05 00 00 00 00 00 if r1 == 0x0 goto +0x5 <.text+0x11d648>
+ LOCAL:   146151:       15 01 05 00 00 00 00 00 if r1 == 0x0 goto +0x5 <.text+0x11d648>
+
+ JUMP PC 146154 DESTINO 146157 IGUAL EN LOCAL: True
+ MAIN:   146154:        15 02 02 00 00 00 00 00 if r2 == 0x0 goto +0x2 <.text+0x11d648>
+ LOCAL:   146154:       15 02 02 00 00 00 00 00 if r2 == 0x0 goto +0x2 <.text+0x11d648>
+
+ CALLX PC 146156 DESTINO None IGUAL EN LOCAL: True
+ MAIN:   146156:        8d 00 00 00 02 00 00 00 callx r0
+ LOCAL:   146156:       8d 00 00 00 02 00 00 00 callx r0
+
+ CALL PC 146160 DESTINO 16931 IGUAL EN LOCAL: True
+ MAIN:   146160:        85 10 00 00 23 42 00 00 call 0x4223
+ LOCAL:   146160:       85 10 00 00 23 42 00 00 call 0x4223
+
+ JUMP PC 146166 DESTINO 146167 IGUAL EN LOCAL: True
+ MAIN:   146166:        95 00 00 00 00 00 00 00 exit
+ LOCAL:   146166:       95 00 00 00 00 00 00 00 exit
+
+ CALL PC 146202 DESTINO -14164 IGUAL EN LOCAL: True
+ MAIN:   146202:        85 10 00 00 ac c8 ff ff call -0x3754
+ LOCAL:   146202:       85 10 00 00 ac c8 ff ff call -0x3754
+
+ JUMP PC 146206 DESTINO 146163 IGUAL EN LOCAL: True
+ MAIN:   146206:        15 08 d4 ff 00 00 00 00 if r8 == 0x0 goto -0x2c <.text+0x11d678>
+ LOCAL:   146206:       15 08 d4 ff 00 00 00 00 if r8 == 0x0 goto -0x2c <.text+0x11d678>
+
+ CALL PC 146212 DESTINO 26091 IGUAL EN LOCAL: True
+ MAIN:   146212:        85 10 00 00 eb 65 00 00 call 0x65eb
+ LOCAL:   146212:       85 10 00 00 eb 65 00 00 call 0x65eb
+
+ CALL PC 146236 DESTINO -98827 IGUAL EN LOCAL: True
+ MAIN:   146236:        85 10 00 00 f5 7d fe ff call -0x1820b
+ LOCAL:   146236:       85 10 00 00 f5 7d fe ff call -0x1820b
+
+ JUMP PC 146239 DESTINO 146248 IGUAL EN LOCAL: True
+ MAIN:   146239:        55 06 08 00 02 00 00 00 if r6 != 0x2 goto +0x8 <.text+0x11d920>
+ LOCAL:   146239:       55 06 08 00 02 00 00 00 if r6 != 0x2 goto +0x8 <.text+0x11d920>
+
+ CALL PC 146244 DESTINO -10313 IGUAL EN LOCAL: True
+ MAIN:   146244:        85 10 00 00 b7 d7 ff ff call -0x2849
+ LOCAL:   146244:       85 10 00 00 b7 d7 ff ff call -0x2849
+
+ JUMP PC 146247 DESTINO 146163 IGUAL EN LOCAL: True
+ MAIN:   146247:        05 00 ab ff 00 00 00 00 goto -0x55 <.text+0x11d678>
+ LOCAL:   146247:       05 00 ab ff 00 00 00 00 goto -0x55 <.text+0x11d678>
+
+ JUMP PC 146249 DESTINO 146163 IGUAL EN LOCAL: True
+ MAIN:   146249:        05 00 a9 ff 00 00 00 00 goto -0x57 <.text+0x11d678>
+ LOCAL:   146249:       05 00 a9 ff 00 00 00 00 goto -0x57 <.text+0x11d678>
+
+ CALL PC 146258 DESTINO -1 IGUAL EN LOCAL: True
+ MAIN:   146258:        85 10 00 00 ff ff ff ff call -0x1
+ LOCAL:   146258:       85 10 00 00 ff ff ff ff call -0x1
+
+ JUMP PC 146260 DESTINO 146285 IGUAL EN LOCAL: True
+ MAIN:   146260:        15 01 18 00 00 00 00 00 if r1 == 0x0 goto +0x18 <.text+0x11da48>
+ LOCAL:   146260:       15 01 18 00 00 00 00 00 if r1 == 0x0 goto +0x18 <.text+0x11da48>
+
+ CALL PC 146270 DESTINO -33695 IGUAL EN LOCAL: True
+ MAIN:   146270:        85 10 00 00 61 7c ff ff call -0x839f
+ LOCAL:   146270:       85 10 00 00 61 7c ff ff call -0x839f
+
+ JUMP PC 146273 DESTINO 146283 IGUAL EN LOCAL: True
+ MAIN:   146273:        15 01 09 00 01 00 00 00 if r1 == 0x1 goto +0x9 <.text+0x11da38>
+ LOCAL:   146273:       15 01 09 00 01 00 00 00 if r1 == 0x1 goto +0x9 <.text+0x11da38>
+
+ CALL PC 146279 DESTINO -143808 IGUAL EN LOCAL: False
+ MAIN:   146279:        85 10 00 00 40 ce fd ff call -0x231c0
+ LOCAL:   146279:       85 10 00 00 00 ce fd ff call -0x23200
+
+ JUMP PC 146282 DESTINO 146306 IGUAL EN LOCAL: True
+ MAIN:   146282:        55 01 17 00 01 00 00 00 if r1 != 0x1 goto +0x17 <.text+0x11daf0>
+ LOCAL:   146282:       55 01 17 00 01 00 00 00 if r1 != 0x1 goto +0x17 <.text+0x11daf0>
+
+ JUMP PC 146284 DESTINO 146319 IGUAL EN LOCAL: True
+ MAIN:   146284:        05 00 22 00 00 00 00 00 goto +0x22 <.text+0x11db58>
+ LOCAL:   146284:       05 00 22 00 00 00 00 00 goto +0x22 <.text+0x11db58>
+
+ CALL PC 146287 DESTINO 21173 IGUAL EN LOCAL: True
+ MAIN:   146287:        85 10 00 00 b5 52 00 00 call 0x52b5
+ LOCAL:   146287:       85 10 00 00 b5 52 00 00 call 0x52b5
+
+ JUMP PC 146292 DESTINO 146299 IGUAL EN LOCAL: True
+ MAIN:   146292:        a5 02 06 00 02 00 00 00 if r2 < 0x2 goto +0x6 <.text+0x11dab8>
+ LOCAL:   146292:       a5 02 06 00 02 00 00 00 if r2 < 0x2 goto +0x6 <.text+0x11dab8>
+
+ JUMP PC 146293 DESTINO 146299 IGUAL EN LOCAL: True
+ MAIN:   146293:        15 01 05 00 00 00 00 00 if r1 == 0x0 goto +0x5 <.text+0x11dab8>
+ LOCAL:   146293:       15 01 05 00 00 00 00 00 if r1 == 0x0 goto +0x5 <.text+0x11dab8>
+
+ JUMP PC 146296 DESTINO 146299 IGUAL EN LOCAL: True
+ MAIN:   146296:        15 02 02 00 00 00 00 00 if r2 == 0x0 goto +0x2 <.text+0x11dab8>
+ LOCAL:   146296:       15 02 02 00 00 00 00 00 if r2 == 0x0 goto +0x2 <.text+0x11dab8>
+
+ CALLX PC 146298 DESTINO None IGUAL EN LOCAL: True
+ MAIN:   146298:        8d 00 00 00 02 00 00 00 callx r0
+ LOCAL:   146298:       8d 00 00 00 02 00 00 00 callx r0
+
+ CALL PC 146302 DESTINO 16789 IGUAL EN LOCAL: True
+ MAIN:   146302:        85 10 00 00 95 41 00 00 call 0x4195
+ LOCAL:   146302:       85 10 00 00 95 41 00 00 call 0x4195
+
+ JUMP PC 146305 DESTINO 146319 IGUAL EN LOCAL: True
+ MAIN:   146305:        05 00 0d 00 00 00 00 00 goto +0xd <.text+0x11db58>
+ LOCAL:   146305:       05 00 0d 00 00 00 00 00 goto +0xd <.text+0x11db58>
+
+ CALL PC 146316 DESTINO -33457 IGUAL EN LOCAL: True
+ MAIN:   146316:        85 10 00 00 4f 7d ff ff call -0x82b1
+ LOCAL:   146316:       85 10 00 00 4f 7d ff ff call -0x82b1
+
+ JUMP PC 146321 DESTINO 146322 IGUAL EN LOCAL: True
+ MAIN:   146321:        95 00 00 00 00 00 00 00 exit
+ LOCAL:   146321:       95 00 00 00 00 00 00 00 exit
+
+ CALL PC 146329 DESTINO -1 IGUAL EN LOCAL: True
+ MAIN:   146329:        85 10 00 00 ff ff ff ff call -0x1
+ LOCAL:   146329:       85 10 00 00 ff ff ff ff call -0x1
+
+ CALL PC 146342 DESTINO -35804 IGUAL EN LOCAL: True
+ MAIN:   146342:        85 10 00 00 24 74 ff ff call -0x8bdc
+ LOCAL:   146342:       85 10 00 00 24 74 ff ff call -0x8bdc
+
+ JUMP PC 146346 DESTINO 146377 IGUAL EN LOCAL: True
+ MAIN:   146346:        15 03 1e 00 00 00 00 00 if r3 == 0x0 goto +0x1e <.text+0x11dd28>
+ LOCAL:   146346:       15 03 1e 00 00 00 00 00 if r3 == 0x0 goto +0x1e <.text+0x11dd28>
+
+ CALL PC 146364 DESTINO -103584 IGUAL EN LOCAL: True
+ MAIN:   146364:        85 10 00 00 60 6b fe ff call -0x194a0
+ LOCAL:   146364:       85 10 00 00 60 6b fe ff call -0x194a0
+
+ JUMP PC 146366 DESTINO 146376 IGUAL EN LOCAL: True
+ MAIN:   146366:        55 01 09 00 02 00 00 00 if r1 != 0x2 goto +0x9 <.text+0x11dd20>
+ LOCAL:   146366:       55 01 09 00 02 00 00 00 if r1 != 0x2 goto +0x9 <.text+0x11dd20>
+
+ CALL PC 146372 DESTINO -34697 IGUAL EN LOCAL: True
+ MAIN:   146372:        85 10 00 00 77 78 ff ff call -0x8789
+ LOCAL:   146372:       85 10 00 00 77 78 ff ff call -0x8789
+
+ JUMP PC 146375 DESTINO 146377 IGUAL EN LOCAL: True
+ MAIN:   146375:        05 00 01 00 00 00 00 00 goto +0x1 <.text+0x11dd28>
+ LOCAL:   146375:       05 00 01 00 00 00 00 00 goto +0x1 <.text+0x11dd28>
+
+ JUMP PC 146379 DESTINO 146380 IGUAL EN LOCAL: True
+ MAIN:   146379:        95 00 00 00 00 00 00 00 exit
+ LOCAL:   146379:       95 00 00 00 00 00 00 00 exit
+
+ CALL PC 146388 DESTINO -1 IGUAL EN LOCAL: True
+ MAIN:   146388:        85 10 00 00 ff ff ff ff call -0x1
+ LOCAL:   146388:       85 10 00 00 ff ff ff ff call -0x1
+
+ JUMP PC 146390 DESTINO 146392 IGUAL EN LOCAL: True
+ MAIN:   146390:        15 02 01 00 00 00 00 00 if r2 == 0x0 goto +0x1 <.text+0x11dda0>
+ LOCAL:   146390:       15 02 01 00 00 00 00 00 if r2 == 0x0 goto +0x1 <.text+0x11dda0>
+
+ JUMP PC 146391 DESTINO 146417 IGUAL EN LOCAL: True
+ MAIN:   146391:        25 02 19 00 04 00 00 00 if r2 > 0x4 goto +0x19 <.text+0x11de68>
+ LOCAL:   146391:       25 02 19 00 04 00 00 00 if r2 > 0x4 goto +0x19 <.text+0x11de68>
+
+ CALL PC 146394 DESTINO 21066 IGUAL EN LOCAL: True
+ MAIN:   146394:        85 10 00 00 4a 52 00 00 call 0x524a
+ LOCAL:   146394:       85 10 00 00 4a 52 00 00 call 0x524a
+
+ JUMP PC 146400 DESTINO 146407 IGUAL EN LOCAL: True
+ MAIN:   146400:        a5 02 06 00 02 00 00 00 if r2 < 0x2 goto +0x6 <.text+0x11de18>
+ LOCAL:   146400:       a5 02 06 00 02 00 00 00 if r2 < 0x2 goto +0x6 <.text+0x11de18>
+
+ JUMP PC 146401 DESTINO 146407 IGUAL EN LOCAL: True
+ MAIN:   146401:        15 01 05 00 00 00 00 00 if r1 == 0x0 goto +0x5 <.text+0x11de18>
+ LOCAL:   146401:       15 01 05 00 00 00 00 00 if r1 == 0x0 goto +0x5 <.text+0x11de18>
+
+ JUMP PC 146404 DESTINO 146407 IGUAL EN LOCAL: True
+ MAIN:   146404:        15 02 02 00 00 00 00 00 if r2 == 0x0 goto +0x2 <.text+0x11de18>
+ LOCAL:   146404:       15 02 02 00 00 00 00 00 if r2 == 0x0 goto +0x2 <.text+0x11de18>
+
+ CALLX PC 146406 DESTINO None IGUAL EN LOCAL: True
+ MAIN:   146406:        8d 00 00 00 02 00 00 00 callx r0
+ LOCAL:   146406:       8d 00 00 00 02 00 00 00 callx r0
+
+ CALL PC 146410 DESTINO 16681 IGUAL EN LOCAL: True
+ MAIN:   146410:        85 10 00 00 29 41 00 00 call 0x4129
+ LOCAL:   146410:       85 10 00 00 29 41 00 00 call 0x4129
+
+ JUMP PC 146416 DESTINO 146417 IGUAL EN LOCAL: True
+ MAIN:   146416:        95 00 00 00 00 00 00 00 exit
+ LOCAL:   146416:       95 00 00 00 00 00 00 00 exit
+
+ JUMP PC 146424 DESTINO 146512 IGUAL EN LOCAL: True
+ MAIN:   146424:        15 01 57 00 00 00 00 00 if r1 == 0x0 goto +0x57 <.text+0x11e160>
+ LOCAL:   146424:       15 01 57 00 00 00 00 00 if r1 == 0x0 goto +0x57 <.text+0x11e160>
+
+ CALL PC 146426 DESTINO 3324 IGUAL EN LOCAL: True
+ MAIN:   146426:        85 10 00 00 fc 0c 00 00 call 0xcfc
+ LOCAL:   146426:       85 10 00 00 fc 0c 00 00 call 0xcfc
+
+ JUMP PC 146432 DESTINO 146434 IGUAL EN LOCAL: True
+ MAIN:   146432:        15 01 01 00 00 00 00 00 if r1 == 0x0 goto +0x1 <.text+0x11def0>
+ LOCAL:   146432:       15 01 01 00 00 00 00 00 if r1 == 0x0 goto +0x1 <.text+0x11def0>
+
+ JUMP PC 146436 DESTINO 146438 IGUAL EN LOCAL: True
+ MAIN:   146436:        a5 01 01 00 80 00 00 00 if r1 < 0x80 goto +0x1 <.text+0x11df10>
+ LOCAL:   146436:       a5 01 01 00 80 00 00 00 if r1 < 0x80 goto +0x1 <.text+0x11df10>
+
+ JUMP PC 146444 DESTINO 146516 IGUAL EN LOCAL: True
+ MAIN:   146444:        bd 45 47 00 00 00 00 00 if r5 <= r4 goto +0x47 <.text+0x11e180>
+ LOCAL:   146444:       bd 45 47 00 00 00 00 00 if r5 <= r4 goto +0x47 <.text+0x11e180>
+
+ JUMP PC 146445 DESTINO 146518 IGUAL EN LOCAL: True
+ MAIN:   146445:        15 00 48 00 00 00 00 00 if r0 == 0x0 goto +0x48 <.text+0x11e190>
+ LOCAL:   146445:       15 00 48 00 00 00 00 00 if r0 == 0x0 goto +0x48 <.text+0x11e190>
+
+ JUMP PC 146448 DESTINO 146522 IGUAL EN LOCAL: True
+ MAIN:   146448:        bd 41 49 00 00 00 00 00 if r1 <= r4 goto +0x49 <.text+0x11e1b0>
+ LOCAL:   146448:       bd 41 49 00 00 00 00 00 if r1 <= r4 goto +0x49 <.text+0x11e1b0>
+
+ JUMP PC 146459 DESTINO 146483 IGUAL EN LOCAL: True
+ MAIN:   146459:        05 00 17 00 00 00 00 00 goto +0x17 <.text+0x11e078>
+ LOCAL:   146459:       05 00 17 00 00 00 00 00 goto +0x17 <.text+0x11e078>
+
+ JUMP PC 146482 DESTINO 146526 IGUAL EN LOCAL: True
+ MAIN:   146482:        3d 32 2b 00 00 00 00 00 if r2 >= r3 goto +0x2b <.text+0x11e1d0>
+ LOCAL:   146482:       3d 32 2b 00 00 00 00 00 if r2 >= r3 goto +0x2b <.text+0x11e1d0>
+
+ JUMP PC 146483 DESTINO 146392 IGUAL EN LOCAL: True
+ MAIN:   146483:        b5 04 a4 ff 1f 00 00 00 if r4 <= 0x1f goto -0x5c <.text+0x11dda0>
+ LOCAL:   146483:       b5 04 a4 ff 1f 00 00 00 if r4 <= 0x1f goto -0x5c <.text+0x11dda0>
+
+ JUMP PC 146500 DESTINO 146460 IGUAL EN LOCAL: True
+ MAIN:   146500:        5d 26 d7 ff 00 00 00 00 if r6 != r2 goto -0x29 <.text+0x11dfc0>
+ LOCAL:   146500:       5d 26 d7 ff 00 00 00 00 if r6 != r2 goto -0x29 <.text+0x11dfc0>
+
+ CALL PC 146507 DESTINO -135503 IGUAL EN LOCAL: False
+ MAIN:   146507:        85 10 00 00 b1 ee fd ff call -0x2114f
+ LOCAL:   146507:       85 10 00 00 82 ee fd ff call -0x2117e
+
+ JUMP PC 146511 DESTINO 146460 IGUAL EN LOCAL: True
+ MAIN:   146511:        05 00 cc ff 00 00 00 00 goto -0x34 <.text+0x11dfc0>
+ LOCAL:   146511:       05 00 cc ff 00 00 00 00 goto -0x34 <.text+0x11dfc0>
+
+ JUMP PC 146515 DESTINO 146531 IGUAL EN LOCAL: True
+ MAIN:   146515:        05 00 0f 00 00 00 00 00 goto +0xf <.text+0x11e1f8>
+ LOCAL:   146515:       05 00 0f 00 00 00 00 00 goto +0xf <.text+0x11e1f8>
+
+ JUMP PC 146517 DESTINO 146446 IGUAL EN LOCAL: True
+ MAIN:   146517:        55 00 b8 ff 00 00 00 00 if r0 != 0x0 goto -0x48 <.text+0x11df50>
+ LOCAL:   146517:       55 00 b8 ff 00 00 00 00 if r0 != 0x0 goto -0x48 <.text+0x11df50>
+
+ JUMP PC 146521 DESTINO 146449 IGUAL EN LOCAL: True
+ MAIN:   146521:        2d 41 b7 ff 00 00 00 00 if r1 > r4 goto -0x49 <.text+0x11df68>
+ LOCAL:   146521:       2d 41 b7 ff 00 00 00 00 if r1 > r4 goto -0x49 <.text+0x11df68>
+
+ CALL PC 146525 DESTINO 21455 IGUAL EN LOCAL: True
+ MAIN:   146525:        85 10 00 00 cf 53 00 00 call 0x53cf
+ LOCAL:   146525:       85 10 00 00 cf 53 00 00 call 0x53cf
+
+ JUMP PC 146530 DESTINO 146396 IGUAL EN LOCAL: True
+ MAIN:   146530:        1d 18 79 ff 00 00 00 00 if r8 == r1 goto -0x87 <.text+0x11ddc0>
+ LOCAL:   146530:       1d 18 79 ff 00 00 00 00 if r8 == r1 goto -0x87 <.text+0x11ddc0>
+
+ CALL PC 146546 DESTINO -34811 IGUAL EN LOCAL: True
+ MAIN:   146546:        85 10 00 00 05 78 ff ff call -0x87fb
+ LOCAL:   146546:       85 10 00 00 05 78 ff ff call -0x87fb
+
+ JUMP PC 146550 DESTINO 146413 IGUAL EN LOCAL: True
+ MAIN:   146550:        15 03 76 ff 00 00 00 00 if r3 == 0x0 goto -0x8a <.text+0x11de48>
+ LOCAL:   146550:       15 03 76 ff 00 00 00 00 if r3 == 0x0 goto -0x8a <.text+0x11de48>
+
+ CALL PC 146574 DESTINO -103715 IGUAL EN LOCAL: True
+ MAIN:   146574:        85 10 00 00 dd 6a fe ff call -0x19523
+ LOCAL:   146574:       85 10 00 00 dd 6a fe ff call -0x19523
+
+ JUMP PC 146576 DESTINO 146586 IGUAL EN LOCAL: True
+ MAIN:   146576:        55 01 09 00 02 00 00 00 if r1 != 0x2 goto +0x9 <.text+0x11e3b0>
+ LOCAL:   146576:       55 01 09 00 02 00 00 00 if r1 != 0x2 goto +0x9 <.text+0x11e3b0>
+
+ CALL PC 146582 DESTINO -34907 IGUAL EN LOCAL: True
+ MAIN:   146582:        85 10 00 00 a5 77 ff ff call -0x885b
+ LOCAL:   146582:       85 10 00 00 a5 77 ff ff call -0x885b
+
+ JUMP PC 146585 DESTINO 146413 IGUAL EN LOCAL: True
+ MAIN:   146585:        05 00 53 ff 00 00 00 00 goto -0xad <.text+0x11de48>
+ LOCAL:   146585:       05 00 53 ff 00 00 00 00 goto -0xad <.text+0x11de48>
+
+ JUMP PC 146587 DESTINO 146413 IGUAL EN LOCAL: True
+ MAIN:   146587:        05 00 51 ff 00 00 00 00 goto -0xaf <.text+0x11de48>
+ LOCAL:   146587:       05 00 51 ff 00 00 00 00 goto -0xaf <.text+0x11de48>
+
+ CALL PC 146596 DESTINO -1 IGUAL EN LOCAL: True
+ MAIN:   146596:        85 10 00 00 ff ff ff ff call -0x1
+ LOCAL:   146596:       85 10 00 00 ff ff ff ff call -0x1
+
+ JUMP PC 146598 DESTINO 146620 IGUAL EN LOCAL: True
+ MAIN:   146598:        25 01 15 00 1f 00 00 00 if r1 > 0x1f goto +0x15 <.text+0x11e4c0>
+ LOCAL:   146598:       25 01 15 00 1f 00 00 00 if r1 > 0x1f goto +0x15 <.text+0x11e4c0>
+
+ CALL PC 146601 DESTINO 20859 IGUAL EN LOCAL: True
+ MAIN:   146601:        85 10 00 00 7b 51 00 00 call 0x517b
+ LOCAL:   146601:       85 10 00 00 7b 51 00 00 call 0x517b
+
+ JUMP PC 146606 DESTINO 146613 IGUAL EN LOCAL: True
+ MAIN:   146606:        a5 02 06 00 02 00 00 00 if r2 < 0x2 goto +0x6 <.text+0x11e488>
+ LOCAL:   146606:       a5 02 06 00 02 00 00 00 if r2 < 0x2 goto +0x6 <.text+0x11e488>
+
+ JUMP PC 146607 DESTINO 146613 IGUAL EN LOCAL: True
+ MAIN:   146607:        15 01 05 00 00 00 00 00 if r1 == 0x0 goto +0x5 <.text+0x11e488>
+ LOCAL:   146607:       15 01 05 00 00 00 00 00 if r1 == 0x0 goto +0x5 <.text+0x11e488>
+
+ JUMP PC 146610 DESTINO 146613 IGUAL EN LOCAL: True
+ MAIN:   146610:        15 02 02 00 00 00 00 00 if r2 == 0x0 goto +0x2 <.text+0x11e488>
+ LOCAL:   146610:       15 02 02 00 00 00 00 00 if r2 == 0x0 goto +0x2 <.text+0x11e488>
+
+ CALLX PC 146612 DESTINO None IGUAL EN LOCAL: True
+ MAIN:   146612:        8d 00 00 00 02 00 00 00 callx r0
+ LOCAL:   146612:       8d 00 00 00 02 00 00 00 callx r0
+
+ CALL PC 146616 DESTINO 16475 IGUAL EN LOCAL: True
+ MAIN:   146616:        85 10 00 00 5b 40 00 00 call 0x405b
+ LOCAL:   146616:       85 10 00 00 5b 40 00 00 call 0x405b
+
+ JUMP PC 146619 DESTINO 146724 IGUAL EN LOCAL: True
+ MAIN:   146619:        05 00 68 00 00 00 00 00 goto +0x68 <.text+0x11e800>
+ LOCAL:   146619:       05 00 68 00 00 00 00 00 goto +0x68 <.text+0x11e800>
+
+ CALL PC 146639 DESTINO -34398 IGUAL EN LOCAL: True
+ MAIN:   146639:        85 10 00 00 a2 79 ff ff call -0x865e
+ LOCAL:   146639:       85 10 00 00 a2 79 ff ff call -0x865e
+
+ JUMP PC 146642 DESTINO 146652 IGUAL EN LOCAL: True
+ MAIN:   146642:        15 01 09 00 01 00 00 00 if r1 == 0x1 goto +0x9 <.text+0x11e5c0>
+ LOCAL:   146642:       15 01 09 00 01 00 00 00 if r1 == 0x1 goto +0x9 <.text+0x11e5c0>
+
+ CALL PC 146648 DESTINO -144177 IGUAL EN LOCAL: False
+ MAIN:   146648:        85 10 00 00 cf cc fd ff call -0x23331
+ LOCAL:   146648:       85 10 00 00 8f cc fd ff call -0x23371
+
+ JUMP PC 146651 DESTINO 146654 IGUAL EN LOCAL: True
+ MAIN:   146651:        55 01 02 00 01 00 00 00 if r1 != 0x1 goto +0x2 <.text+0x11e5d0>
+ LOCAL:   146651:       55 01 02 00 01 00 00 00 if r1 != 0x1 goto +0x2 <.text+0x11e5d0>
+
+ JUMP PC 146653 DESTINO 146723 IGUAL EN LOCAL: True
+ MAIN:   146653:        05 00 45 00 00 00 00 00 goto +0x45 <.text+0x11e7f8>
+ LOCAL:   146653:       05 00 45 00 00 00 00 00 goto +0x45 <.text+0x11e7f8>
+
+ CALL PC 146720 DESTINO -33861 IGUAL EN LOCAL: True
+ MAIN:   146720:        85 10 00 00 bb 7b ff ff call -0x8445
+ LOCAL:   146720:       85 10 00 00 bb 7b ff ff call -0x8445
+
+ JUMP PC 146726 DESTINO 146727 IGUAL EN LOCAL: True
+ MAIN:   146726:        95 00 00 00 00 00 00 00 exit
+ LOCAL:   146726:       95 00 00 00 00 00 00 00 exit
+
+ CALL PC 146735 DESTINO -1 IGUAL EN LOCAL: True
+ MAIN:   146735:        85 10 00 00 ff ff ff ff call -0x1
+ LOCAL:   146735:       85 10 00 00 ff ff ff ff call -0x1
+
+ JUMP PC 146737 DESTINO 146762 IGUAL EN LOCAL: True
+ MAIN:   146737:        35 01 18 00 08 00 00 00 if r1 >= 0x8 goto +0x18 <.text+0x11e930>
+ LOCAL:   146737:       35 01 18 00 08 00 00 00 if r1 >= 0x8 goto +0x18 <.text+0x11e930>
+
+ CALL PC 146740 DESTINO 20720 IGUAL EN LOCAL: True
+ MAIN:   146740:        85 10 00 00 f0 50 00 00 call 0x50f0
+ LOCAL:   146740:       85 10 00 00 f0 50 00 00 call 0x50f0
+
+ JUMP PC 146745 DESTINO 146752 IGUAL EN LOCAL: True
+ MAIN:   146745:        a5 02 06 00 02 00 00 00 if r2 < 0x2 goto +0x6 <.text+0x11e8e0>
+ LOCAL:   146745:       a5 02 06 00 02 00 00 00 if r2 < 0x2 goto +0x6 <.text+0x11e8e0>
+
+ JUMP PC 146746 DESTINO 146752 IGUAL EN LOCAL: True
+ MAIN:   146746:        15 01 05 00 00 00 00 00 if r1 == 0x0 goto +0x5 <.text+0x11e8e0>
+ LOCAL:   146746:       15 01 05 00 00 00 00 00 if r1 == 0x0 goto +0x5 <.text+0x11e8e0>
+
+ JUMP PC 146749 DESTINO 146752 IGUAL EN LOCAL: True
+ MAIN:   146749:        15 02 02 00 00 00 00 00 if r2 == 0x0 goto +0x2 <.text+0x11e8e0>
+ LOCAL:   146749:       15 02 02 00 00 00 00 00 if r2 == 0x0 goto +0x2 <.text+0x11e8e0>
+
+ CALLX PC 146751 DESTINO None IGUAL EN LOCAL: True
+ MAIN:   146751:        8d 00 00 00 02 00 00 00 callx r0
+ LOCAL:   146751:       8d 00 00 00 02 00 00 00 callx r0
+
+ CALL PC 146755 DESTINO 16336 IGUAL EN LOCAL: True
+ MAIN:   146755:        85 10 00 00 d0 3f 00 00 call 0x3fd0
+ LOCAL:   146755:       85 10 00 00 d0 3f 00 00 call 0x3fd0
+
+ JUMP PC 146761 DESTINO 146762 IGUAL EN LOCAL: True
+ MAIN:   146761:        95 00 00 00 00 00 00 00 exit
+ LOCAL:   146761:       95 00 00 00 00 00 00 00 exit
+
+ JUMP PC 146764 DESTINO 146738 IGUAL EN LOCAL: True
+ MAIN:   146764:        15 02 e5 ff 08 00 00 00 if r2 == 0x8 goto -0x1b <.text+0x11e870>
+ LOCAL:   146764:       15 02 e5 ff 08 00 00 00 if r2 == 0x8 goto -0x1b <.text+0x11e870>
+
+ JUMP PC 146766 DESTINO 146738 IGUAL EN LOCAL: True
+ MAIN:   146766:        15 01 e3 ff 10 00 00 00 if r1 == 0x10 goto -0x1d <.text+0x11e870>
+ LOCAL:   146766:       15 01 e3 ff 10 00 00 00 if r1 == 0x10 goto -0x1d <.text+0x11e870>
+
+ CALL PC 146788 DESTINO -43603 IGUAL EN LOCAL: True
+ MAIN:   146788:        85 10 00 00 ad 55 ff ff call -0xaa53
+ LOCAL:   146788:       85 10 00 00 ad 55 ff ff call -0xaa53
+
+ JUMP PC 146792 DESTINO 146758 IGUAL EN LOCAL: True
+ MAIN:   146792:        15 09 dd ff 00 00 00 00 if r9 == 0x0 goto -0x23 <.text+0x11e910>
+ LOCAL:   146792:       15 09 dd ff 00 00 00 00 if r9 == 0x0 goto -0x23 <.text+0x11e910>
+
+ CALL PC 146798 DESTINO 25505 IGUAL EN LOCAL: True
+ MAIN:   146798:        85 10 00 00 a1 63 00 00 call 0x63a1
+ LOCAL:   146798:       85 10 00 00 a1 63 00 00 call 0x63a1
+
+ CALL PC 146820 DESTINO -110251 IGUAL EN LOCAL: True
+ MAIN:   146820:        85 10 00 00 55 51 fe ff call -0x1aeab
+ LOCAL:   146820:       85 10 00 00 55 51 fe ff call -0x1aeab
+
+ JUMP PC 146822 DESTINO 146832 IGUAL EN LOCAL: True
+ MAIN:   146822:        55 07 09 00 02 00 00 00 if r7 != 0x2 goto +0x9 <.text+0x11eb60>
+ LOCAL:   146822:       55 07 09 00 02 00 00 00 if r7 != 0x2 goto +0x9 <.text+0x11eb60>
+
+ CALL PC 146828 DESTINO -42650 IGUAL EN LOCAL: True
+ MAIN:   146828:        85 10 00 00 66 59 ff ff call -0xa69a
+ LOCAL:   146828:       85 10 00 00 66 59 ff ff call -0xa69a
+
+ JUMP PC 146831 DESTINO 146758 IGUAL EN LOCAL: True
+ MAIN:   146831:        05 00 b6 ff 00 00 00 00 goto -0x4a <.text+0x11e910>
+ LOCAL:   146831:       05 00 b6 ff 00 00 00 00 goto -0x4a <.text+0x11e910>
+
+ JUMP PC 146833 DESTINO 146758 IGUAL EN LOCAL: True
+ MAIN:   146833:        05 00 b4 ff 00 00 00 00 goto -0x4c <.text+0x11e910>
+ LOCAL:   146833:       05 00 b4 ff 00 00 00 00 goto -0x4c <.text+0x11e910>
+
+ CALL PC 146842 DESTINO -1 IGUAL EN LOCAL: True
+ MAIN:   146842:        85 10 00 00 ff ff ff ff call -0x1
+ LOCAL:   146842:       85 10 00 00 ff ff ff ff call -0x1
+
+ JUMP PC 146844 DESTINO 146898 IGUAL EN LOCAL: True
+ MAIN:   146844:        15 01 35 00 00 00 00 00 if r1 == 0x0 goto +0x35 <.text+0x11ed70>
+ LOCAL:   146844:       15 01 35 00 00 00 00 00 if r1 == 0x0 goto +0x35 <.text+0x11ed70>
+
+ CALL PC 146854 DESTINO -41872 IGUAL EN LOCAL: True
+ MAIN:   146854:        85 10 00 00 70 5c ff ff call -0xa390
+ LOCAL:   146854:       85 10 00 00 70 5c ff ff call -0xa390
+
+ JUMP PC 146858 DESTINO 146920 IGUAL EN LOCAL: True
+ MAIN:   146858:        15 03 3d 00 00 00 00 00 if r3 == 0x0 goto +0x3d <.text+0x11ee20>
+ LOCAL:   146858:       15 03 3d 00 00 00 00 00 if r3 == 0x0 goto +0x3d <.text+0x11ee20>
+
+ CALL PC 146886 DESTINO -107039 IGUAL EN LOCAL: True
+ MAIN:   146886:        85 10 00 00 e1 5d fe ff call -0x1a21f
+ LOCAL:   146886:       85 10 00 00 e1 5d fe ff call -0x1a21f
+
+ JUMP PC 146888 DESTINO 146919 IGUAL EN LOCAL: True
+ MAIN:   146888:        55 01 1e 00 02 00 00 00 if r1 != 0x2 goto +0x1e <.text+0x11ee18>
+ LOCAL:   146888:       55 01 1e 00 02 00 00 00 if r1 != 0x2 goto +0x1e <.text+0x11ee18>
+
+ CALL PC 146894 DESTINO -41159 IGUAL EN LOCAL: True
+ MAIN:   146894:        85 10 00 00 39 5f ff ff call -0xa0c7
+ LOCAL:   146894:       85 10 00 00 39 5f ff ff call -0xa0c7
+
+ JUMP PC 146897 DESTINO 146920 IGUAL EN LOCAL: True
+ MAIN:   146897:        05 00 16 00 00 00 00 00 goto +0x16 <.text+0x11ee20>
+ LOCAL:   146897:       05 00 16 00 00 00 00 00 goto +0x16 <.text+0x11ee20>
+
+ CALL PC 146900 DESTINO 20560 IGUAL EN LOCAL: True
+ MAIN:   146900:        85 10 00 00 50 50 00 00 call 0x5050
+ LOCAL:   146900:       85 10 00 00 50 50 00 00 call 0x5050
+
+ JUMP PC 146905 DESTINO 146912 IGUAL EN LOCAL: True
+ MAIN:   146905:        a5 02 06 00 02 00 00 00 if r2 < 0x2 goto +0x6 <.text+0x11ede0>
+ LOCAL:   146905:       a5 02 06 00 02 00 00 00 if r2 < 0x2 goto +0x6 <.text+0x11ede0>
+
+ JUMP PC 146906 DESTINO 146912 IGUAL EN LOCAL: True
+ MAIN:   146906:        15 01 05 00 00 00 00 00 if r1 == 0x0 goto +0x5 <.text+0x11ede0>
+ LOCAL:   146906:       15 01 05 00 00 00 00 00 if r1 == 0x0 goto +0x5 <.text+0x11ede0>
+
+ JUMP PC 146909 DESTINO 146912 IGUAL EN LOCAL: True
+ MAIN:   146909:        15 02 02 00 00 00 00 00 if r2 == 0x0 goto +0x2 <.text+0x11ede0>
+ LOCAL:   146909:       15 02 02 00 00 00 00 00 if r2 == 0x0 goto +0x2 <.text+0x11ede0>
+
+ CALLX PC 146911 DESTINO None IGUAL EN LOCAL: True
+ MAIN:   146911:        8d 00 00 00 02 00 00 00 callx r0
+ LOCAL:   146911:       8d 00 00 00 02 00 00 00 callx r0
+
+ CALL PC 146915 DESTINO 16176 IGUAL EN LOCAL: True
+ MAIN:   146915:        85 10 00 00 30 3f 00 00 call 0x3f30
+ LOCAL:   146915:       85 10 00 00 30 3f 00 00 call 0x3f30
+
+ JUMP PC 146918 DESTINO 146920 IGUAL EN LOCAL: True
+ MAIN:   146918:        05 00 01 00 00 00 00 00 goto +0x1 <.text+0x11ee20>
+ LOCAL:   146918:       05 00 01 00 00 00 00 00 goto +0x1 <.text+0x11ee20>
+
+ JUMP PC 146922 DESTINO 146923 IGUAL EN LOCAL: True
+ MAIN:   146922:        95 00 00 00 00 00 00 00 exit
+ LOCAL:   146922:       95 00 00 00 00 00 00 00 exit
+
+ CALL PC 146930 DESTINO -1 IGUAL EN LOCAL: True
+ MAIN:   146930:        85 10 00 00 ff ff ff ff call -0x1
+ LOCAL:   146930:       85 10 00 00 ff ff ff ff call -0x1
+
+ CALL PC 146938 DESTINO -43927 IGUAL EN LOCAL: True
+ MAIN:   146938:        85 10 00 00 69 54 ff ff call -0xab97
+ LOCAL:   146938:       85 10 00 00 69 54 ff ff call -0xab97
+
+ JUMP PC 146941 DESTINO 146968 IGUAL EN LOCAL: True
+ MAIN:   146941:        55 01 1a 00 02 00 00 00 if r1 != 0x2 goto +0x1a <.text+0x11efa0>
+ LOCAL:   146941:       55 01 1a 00 02 00 00 00 if r1 != 0x2 goto +0x1a <.text+0x11efa0>
+
+ CALL PC 146955 DESTINO -110674 IGUAL EN LOCAL: True
+ MAIN:   146955:        85 10 00 00 ae 4f fe ff call -0x1b052
+ LOCAL:   146955:       85 10 00 00 ae 4f fe ff call -0x1b052
+
+ JUMP PC 146957 DESTINO 146967 IGUAL EN LOCAL: True
+ MAIN:   146957:        55 01 09 00 02 00 00 00 if r1 != 0x2 goto +0x9 <.text+0x11ef98>
+ LOCAL:   146957:       55 01 09 00 02 00 00 00 if r1 != 0x2 goto +0x9 <.text+0x11ef98>
+
+ CALL PC 146963 DESTINO -43836 IGUAL EN LOCAL: True
+ MAIN:   146963:        85 10 00 00 c4 54 ff ff call -0xab3c
+ LOCAL:   146963:       85 10 00 00 c4 54 ff ff call -0xab3c
+
+ JUMP PC 146966 DESTINO 146968 IGUAL EN LOCAL: True
+ MAIN:   146966:        05 00 01 00 00 00 00 00 goto +0x1 <.text+0x11efa0>
+ LOCAL:   146966:       05 00 01 00 00 00 00 00 goto +0x1 <.text+0x11efa0>
+
+ JUMP PC 146970 DESTINO 146971 IGUAL EN LOCAL: True
+ MAIN:   146970:        95 00 00 00 00 00 00 00 exit
+ LOCAL:   146970:       95 00 00 00 00 00 00 00 exit
+
+ CALL PC 146979 DESTINO -1 IGUAL EN LOCAL: True
+ MAIN:   146979:        85 10 00 00 ff ff ff ff call -0x1
+ LOCAL:   146979:       85 10 00 00 ff ff ff ff call -0x1
+
+ JUMP PC 146981 DESTINO 146988 IGUAL EN LOCAL: True
+ MAIN:   146981:        15 01 06 00 00 00 00 00 if r1 == 0x0 goto +0x6 <.text+0x11f040>
+ LOCAL:   146981:       15 01 06 00 00 00 00 00 if r1 == 0x0 goto +0x6 <.text+0x11f040>
+
+ JUMP PC 146982 DESTINO 146988 IGUAL EN LOCAL: True
+ MAIN:   146982:        a5 01 05 00 11 00 00 00 if r1 < 0x11 goto +0x5 <.text+0x11f040>
+ LOCAL:   146982:       a5 01 05 00 11 00 00 00 if r1 < 0x11 goto +0x5 <.text+0x11f040>
+
+ JUMP PC 146985 DESTINO 146988 IGUAL EN LOCAL: True
+ MAIN:   146985:        a5 02 02 00 08 00 00 00 if r2 < 0x8 goto +0x2 <.text+0x11f040>
+ LOCAL:   146985:       a5 02 02 00 08 00 00 00 if r2 < 0x8 goto +0x2 <.text+0x11f040>
+
+ JUMP PC 146987 DESTINO 147011 IGUAL EN LOCAL: True
+ MAIN:   146987:        25 01 17 00 07 00 00 00 if r1 > 0x7 goto +0x17 <.text+0x11f0f8>
+ LOCAL:   146987:       25 01 17 00 07 00 00 00 if r1 > 0x7 goto +0x17 <.text+0x11f0f8>
+
+ CALL PC 146990 DESTINO 20470 IGUAL EN LOCAL: True
+ MAIN:   146990:        85 10 00 00 f6 4f 00 00 call 0x4ff6
+ LOCAL:   146990:       85 10 00 00 f6 4f 00 00 call 0x4ff6
+
+ JUMP PC 146995 DESTINO 147002 IGUAL EN LOCAL: True
+ MAIN:   146995:        a5 02 06 00 02 00 00 00 if r2 < 0x2 goto +0x6 <.text+0x11f0b0>
+ LOCAL:   146995:       a5 02 06 00 02 00 00 00 if r2 < 0x2 goto +0x6 <.text+0x11f0b0>
+
+ JUMP PC 146996 DESTINO 147002 IGUAL EN LOCAL: True
+ MAIN:   146996:        15 01 05 00 00 00 00 00 if r1 == 0x0 goto +0x5 <.text+0x11f0b0>
+ LOCAL:   146996:       15 01 05 00 00 00 00 00 if r1 == 0x0 goto +0x5 <.text+0x11f0b0>
+
+ JUMP PC 146999 DESTINO 147002 IGUAL EN LOCAL: True
+ MAIN:   146999:        15 02 02 00 00 00 00 00 if r2 == 0x0 goto +0x2 <.text+0x11f0b0>
+ LOCAL:   146999:       15 02 02 00 00 00 00 00 if r2 == 0x0 goto +0x2 <.text+0x11f0b0>
+
+Eventos encontrados: 280
+Informe: /home/audit/RAYDIUM_CLMM_PREDEPLOY_REBUILD_20261231_143527_21502/reward_function_analysis/reward_common_execution_trace.json
+audit@DESKTOP-8FCBQ3R:~/RAYDIUM_CLMM_AUDIT_20261228/raydium-clmm$
+audit@DESKTOP-8FCBQ3R:~/RAYDIUM_CLMM_AUDIT_20261228/raydium-clmm$ echo
+
+audit@DESKTOP-8FCBQ3R:~/RAYDIUM_CLMM_AUDIT_20261228/raydium-clmm$ echo "===== FIN ====="
